@@ -1,43 +1,37 @@
 {
-  "generatedAt": "2026-12-19T18:25:13.120Z",
+  "generatedAt": "2026-12-19T22:07:51.650Z",
   "mock": false,
   "symbols": [
     {
       "symbol": "BTC",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 2470284867.0211916,
-        "oiValue": 2200238107.255308,
+        "turnover24h": 2165033717.2968087,
+        "oiValue": 2247064891.7213,
         "tier": "high"
       },
       "derivs": {
-        "fundingHourlyPct": 0.0011,
-        "fundingAnnualPct": 9.66,
-        "openInterestUsd": 2200238107.255308,
-        "markPrice": 46763.4,
-        "change24hPct": 1.99
+        "fundingHourlyPct": 0.00125,
+        "fundingAnnualPct": 10.95,
+        "openInterestUsd": 2247064891.7213,
+        "markPrice": 47081,
+        "change24hPct": 2.48
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 46763,
-            "atr": 372.16201741278974,
-            "atrPct": 0.8,
+            "price": 47080,
+            "atr": 356.3004836377959,
+            "atrPct": 0.76,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 47274,
-                "brokenAt": 1797667200000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 46850,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 44323,
-                  "brokenAt": 1797588000000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bearish",
@@ -67,28 +61,34 @@
                   "dir": "bullish",
                   "price": 47274,
                   "brokenAt": 1797667200000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 46850,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 46794.207810916254,
-              "e50": 46159.87129635936,
-              "e200": 46209.28941912922,
-              "stack": "mixed",
+              "e20": 46884.381083781846,
+              "e50": 46293.69867160974,
+              "e200": 46254.94043864051,
+              "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 45780,
-                "bottom": 45439,
-                "time": 1797624000000
-              },
-              {
-                "dir": "bullish",
                 "top": 47468,
                 "bottom": 46850,
                 "time": 1797667200000
+              },
+              {
+                "dir": "bullish",
+                "top": 47210,
+                "bottom": 46554,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -118,38 +118,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
+                "top": 43350,
+                "bottom": 43132,
+                "idx": 225,
+                "time": 1797447600000
+              },
+              {
+                "dir": "bullish",
+                "top": 43708,
+                "bottom": 43600,
+                "idx": 226,
+                "time": 1797451200000
+              },
+              {
+                "dir": "bullish",
                 "top": 44664,
                 "bottom": 44337,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 46182,
                 "bottom": 45867,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
                 "dir": "bullish",
                 "top": 46726,
                 "bottom": 46374,
-                "idx": 284,
+                "idx": 280,
                 "time": 1797645600000
-              },
-              {
-                "dir": "bearish",
-                "top": 47233,
-                "bottom": 47210,
-                "idx": 299,
-                "time": 1797699600000
-              },
-              {
-                "dir": "bearish",
-                "top": 47111,
-                "bottom": 46821,
-                "idx": 300,
-                "time": 1797703200000
               }
             ],
             "liquidity": {
@@ -200,40 +200,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 278,
-                "price": 45439,
-                "type": "low",
-                "time": 1797624000000
-              },
-              {
-                "idx": 279,
+                "idx": 275,
                 "price": 46200,
                 "type": "high",
                 "time": 1797627600000
               },
               {
-                "idx": 283,
+                "idx": 279,
                 "price": 47274,
                 "type": "high",
                 "time": 1797642000000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 47468,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 46850,
                 "type": "low",
                 "time": 1797667200000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 47437,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 46554,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -241,9 +241,9 @@
         },
         "4h": {
           "smc": {
-            "price": 46763,
-            "atr": 980.9647105555923,
-            "atrPct": 2.1,
+            "price": 47081,
+            "atr": 945.7529455018545,
+            "atrPct": 2.01,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -292,9 +292,9 @@
               ]
             },
             "ema": {
-              "e20": 45961.42151593019,
-              "e50": 46337.502454158865,
-              "e200": 54343.48367755805,
+              "e20": 46081.05937609109,
+              "e50": 46372.35023017483,
+              "e200": 54270.541254394004,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -341,35 +341,35 @@
                 "dir": "bearish",
                 "top": 58903,
                 "bottom": 56462,
-                "idx": 202,
+                "idx": 201,
                 "time": 1796284800000
               },
               {
                 "dir": "bearish",
                 "top": 55792,
                 "bottom": 54784,
-                "idx": 203,
+                "idx": 202,
                 "time": 1796299200000
               },
               {
                 "dir": "bearish",
                 "top": 49199,
                 "bottom": 49028,
-                "idx": 243,
+                "idx": 242,
                 "time": 1796875200000
               },
               {
                 "dir": "bullish",
                 "top": 45035,
                 "bottom": 44894,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 46786,
                 "bottom": 46200,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               }
             ],
@@ -416,37 +416,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 273,
+                "idx": 272,
                 "price": 43670,
                 "type": "low",
                 "time": 1797307200000
               },
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 46149,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 42489,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 46474,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 43804,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 47468,
                 "type": "high",
                 "time": 1797667200000
@@ -457,9 +457,9 @@
         },
         "1D": {
           "smc": {
-            "price": 46763,
+            "price": 47082,
             "atr": 3006.704630360809,
-            "atrPct": 6.43,
+            "atrPct": 6.39,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -508,9 +508,9 @@
               ]
             },
             "ema": {
-              "e20": 49283.18365871014,
-              "e50": 57889.25190626314,
-              "e200": 68389.73523016182,
+              "e20": 49313.5646110911,
+              "e50": 57901.761710184706,
+              "e200": 68392.90935951505,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -682,38 +682,32 @@
       "symbol": "ETH",
       "bias": "bearish",
       "liquidity": {
-        "turnover24h": 1342611456.7991307,
-        "oiValue": 1172936388.307306,
+        "turnover24h": 1151505504.5160801,
+        "oiValue": 1192310403.6327,
         "tier": "high"
       },
       "derivs": {
-        "fundingHourlyPct": 0.00078,
-        "fundingAnnualPct": 6.81,
-        "openInterestUsd": 1172936388.307306,
-        "markPrice": 1540.21,
-        "change24hPct": 2.43
+        "fundingHourlyPct": 0.00125,
+        "fundingAnnualPct": 10.95,
+        "openInterestUsd": 1192310403.6327,
+        "markPrice": 1556.5,
+        "change24hPct": 1.93
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 1539.8,
-            "atr": 16.41501402832546,
-            "atrPct": 1.07,
+            "price": 1556.5,
+            "atr": 15.244514784286187,
+            "atrPct": 0.98,
             "structure": {
               "trend": "down",
               "lastBreak": {
-                "kind": "CHoCH",
+                "kind": "BOS",
                 "dir": "bearish",
-                "price": 1559.2,
-                "brokenAt": 1797681600000
+                "price": 1553.3,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "CHoCH",
-                  "dir": "bearish",
-                  "price": 1420.8,
-                  "brokenAt": 1797598800000
-                },
                 {
                   "kind": "CHoCH",
                   "dir": "bullish",
@@ -743,28 +737,34 @@
                   "dir": "bearish",
                   "price": 1559.2,
                   "brokenAt": 1797681600000
+                },
+                {
+                  "kind": "BOS",
+                  "dir": "bearish",
+                  "price": 1553.3,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 1546.8678187806377,
-              "e50": 1509.2954068861955,
-              "e200": 1460.1109622841907,
+              "e20": 1549.2433511408094,
+              "e50": 1515.8829025980253,
+              "e200": 1463.9389121019537,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 1589.4,
-                "bottom": 1559.2,
-                "time": 1797667200000
-              },
-              {
-                "dir": "bullish",
                 "top": 1565.3,
                 "bottom": 1553.3,
                 "time": 1797681600000
+              },
+              {
+                "dir": "bullish",
+                "top": 1565.9,
+                "bottom": 1530.8,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -796,36 +796,36 @@
                 "dir": "bullish",
                 "top": 1388,
                 "bottom": 1377,
-                "idx": 236,
+                "idx": 232,
                 "time": 1797472800000
               },
               {
                 "dir": "bullish",
                 "top": 1457.1,
                 "bottom": 1434.1,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 1509.3,
                 "bottom": 1500.8,
-                "idx": 280,
+                "idx": 276,
                 "time": 1797631200000
               },
               {
                 "dir": "bullish",
                 "top": 1540.5,
                 "bottom": 1520.9,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
-                "dir": "bearish",
-                "top": 1560.5,
-                "bottom": 1544,
+                "dir": "bullish",
+                "top": 1553.8,
+                "bottom": 1550.5,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -876,40 +876,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 287,
-                "price": 1547.7,
-                "type": "low",
-                "time": 1797656400000
-              },
-              {
-                "idx": 290,
+                "idx": 286,
                 "price": 1589.4,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 1559.2,
                 "type": "low",
                 "time": 1797667200000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 1573.3,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 1553.3,
                 "type": "low",
                 "time": 1797681600000
               },
               {
-                "idx": 296,
+                "idx": 292,
                 "price": 1567.9,
                 "type": "high",
                 "time": 1797688800000
+              },
+              {
+                "idx": 295,
+                "price": 1530.8,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -917,9 +917,9 @@
         },
         "4h": {
           "smc": {
-            "price": 1539.8,
-            "atr": 38.04212305914383,
-            "atrPct": 2.47,
+            "price": 1556.6,
+            "atr": 37.13197141223946,
+            "atrPct": 2.39,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -968,9 +968,9 @@
               ]
             },
             "ema": {
-              "e20": 1488.494617851698,
-              "e50": 1463.9859763920156,
-              "e200": 1625.9728831868176,
+              "e20": 1495.2910488045989,
+              "e50": 1467.75360727789,
+              "e200": 1625.2181038145895,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -1017,44 +1017,44 @@
                 "dir": "bullish",
                 "top": 1392.9,
                 "bottom": 1361.9,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 1400.5,
                 "bottom": 1400.3,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 1432.7,
                 "bottom": 1409.4,
-                "idx": 287,
+                "idx": 286,
                 "time": 1797508800000
               },
               {
                 "dir": "bullish",
                 "top": 1481,
                 "bottom": 1447.2,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 1514.3,
                 "bottom": 1510.4,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               }
             ],
             "liquidity": {
               "equalHighs": [
                 {
-                  "price": 2251.525,
-                  "count": 3,
-                  "time": 1793404800000
+                  "price": 2252.1,
+                  "count": 2,
+                  "time": 1793995200000
                 },
                 {
                   "price": 1844,
@@ -1097,37 +1097,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
+                "idx": 278,
                 "price": 1414.5,
                 "type": "high",
                 "time": 1797393600000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 1304,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 1508.2,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 290,
+                "idx": 289,
                 "price": 1414.4,
                 "type": "low",
                 "time": 1797552000000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 1419,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 1589.4,
                 "type": "high",
                 "time": 1797667200000
@@ -1138,9 +1138,9 @@
         },
         "1D": {
           "smc": {
-            "price": 1539.8,
+            "price": 1556.6,
             "atr": 103.44870264238386,
-            "atrPct": 6.72,
+            "atrPct": 6.65,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -1189,9 +1189,9 @@
               ]
             },
             "ema": {
-              "e20": 1507.163439641783,
-              "e50": 1722.0699766662044,
-              "e200": 2028.2403718678331,
+              "e20": 1508.7634396417832,
+              "e50": 1722.728800195616,
+              "e200": 2028.4075360469376,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -1361,40 +1361,34 @@
     },
     {
       "symbol": "SOL",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 159751338.00450996,
-        "oiValue": 276633144.324,
+        "turnover24h": 134186371.52029006,
+        "oiValue": 279277277.10557985,
         "tier": "mid"
       },
       "derivs": {
-        "fundingHourlyPct": 0.00113,
-        "fundingAnnualPct": 9.86,
-        "openInterestUsd": 276633144.324,
-        "markPrice": 59.56,
-        "change24hPct": 3.31
+        "fundingHourlyPct": 0.00125,
+        "fundingAnnualPct": 10.95,
+        "openInterestUsd": 279277277.10557985,
+        "markPrice": 60.177,
+        "change24hPct": 3.52
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 59.562,
-            "atr": 0.5816498465230253,
-            "atrPct": 0.98,
+            "price": 60.18,
+            "atr": 0.5556683166513415,
+            "atrPct": 0.92,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 60.553,
-                "brokenAt": 1797692400000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 59.762,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 55.727,
-                  "brokenAt": 1797559200000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bearish",
@@ -1424,28 +1418,34 @@
                   "dir": "bullish",
                   "price": 60.553,
                   "brokenAt": 1797692400000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 59.762,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 59.545290019820996,
-              "e50": 58.30926619858923,
-              "e200": 57.62990778245642,
+              "e20": 59.736732035308265,
+              "e50": 58.57697485558958,
+              "e200": 57.722952980932924,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 57.662,
-                "bottom": 57.113,
-                "time": 1797624000000
-              },
-              {
-                "dir": "bullish",
                 "top": 60.24,
                 "bottom": 59.762,
                 "time": 1797674400000
+              },
+              {
+                "dir": "bullish",
+                "top": 60.258,
+                "bottom": 59.135,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -1475,38 +1475,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
+                "top": 55.071,
+                "bottom": 54.579,
+                "idx": 232,
+                "time": 1797472800000
+              },
+              {
+                "dir": "bullish",
                 "top": 55.378,
                 "bottom": 55.191,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 56.657,
                 "bottom": 56.315,
-                "idx": 275,
+                "idx": 271,
                 "time": 1797613200000
               },
               {
                 "dir": "bullish",
                 "top": 58.768,
                 "bottom": 57.867,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
-                "dir": "bearish",
-                "top": 60.261,
-                "bottom": 60.258,
-                "idx": 299,
-                "time": 1797699600000
-              },
-              {
-                "dir": "bearish",
-                "top": 60.124,
-                "bottom": 59.597,
+                "dir": "bullish",
+                "top": 60.102,
+                "bottom": 59.961,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -1557,40 +1557,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
-                "price": 58.5,
-                "type": "high",
-                "time": 1797627600000
-              },
-              {
-                "idx": 279,
+                "idx": 275,
                 "price": 57.068,
                 "type": "low",
                 "time": 1797627600000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 60.638,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 292,
+                "idx": 288,
                 "price": 59.762,
                 "type": "low",
                 "time": 1797674400000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 60.553,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 60.638,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 59.135,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -1598,9 +1598,9 @@
         },
         "4h": {
           "smc": {
-            "price": 59.567,
-            "atr": 1.3343563219481838,
-            "atrPct": 2.24,
+            "price": 60.18,
+            "atr": 1.3026165846369318,
+            "atrPct": 2.16,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -1649,9 +1649,9 @@
               ]
             },
             "ema": {
-              "e20": 57.77786453036896,
-              "e50": 57.71350064450998,
-              "e200": 65.99523762256688,
+              "e20": 58.03102482452893,
+              "e50": 57.82089077458265,
+              "e200": 65.92673865121702,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -1698,35 +1698,35 @@
                 "dir": "bearish",
                 "top": 64.061,
                 "bottom": 62.509,
-                "idx": 211,
+                "idx": 210,
                 "time": 1796414400000
               },
               {
                 "dir": "bullish",
                 "top": 55.378,
                 "bottom": 54.627,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 55.95,
                 "bottom": 55.686,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 57.068,
                 "bottom": 56.452,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 59.576,
                 "bottom": 58.5,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               }
             ],
@@ -1778,37 +1778,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 267,
+                "idx": 266,
                 "price": 58.264,
                 "type": "high",
                 "time": 1797220800000
               },
               {
-                "idx": 271,
+                "idx": 270,
                 "price": 54.605,
                 "type": "low",
                 "time": 1797278400000
               },
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 56.65,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 52.949,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 58.644,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 54.654,
                 "type": "low",
                 "time": 1797595200000
@@ -1819,9 +1819,9 @@
         },
         "1D": {
           "smc": {
-            "price": 59.567,
+            "price": 60.18,
             "atr": 4.0859150565116495,
-            "atrPct": 6.86,
+            "atrPct": 6.79,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -1870,9 +1870,9 @@
               ]
             },
             "ema": {
-              "e20": 60.73090304928658,
-              "e50": 71.03083544604871,
-              "e200": 84.06974207593521,
+              "e20": 60.78928400166754,
+              "e50": 71.05487466173498,
+              "e200": 84.07584157842278,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -2039,23 +2039,23 @@
       "symbol": "HYPE",
       "bias": "bearish",
       "liquidity": {
-        "turnover24h": 198768574.26215994,
-        "oiValue": 1218607420.2588,
+        "turnover24h": 209434571.52865,
+        "oiValue": 1241859935.025,
         "tier": "mid"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 1218607420.2588,
-        "markPrice": 65.78,
-        "change24hPct": 0.44
+        "openInterestUsd": 1241859935.025,
+        "markPrice": 66.375,
+        "change24hPct": 0.29
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 65.78,
-            "atr": 0.6545113677400397,
-            "atrPct": 1,
+            "price": 66.373,
+            "atr": 0.6582201546415652,
+            "atrPct": 0.99,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -2104,24 +2104,24 @@
               ]
             },
             "ema": {
-              "e20": 65.83749027987108,
-              "e50": 65.2633969915016,
-              "e200": 63.15598767983745,
+              "e20": 66.06799161725515,
+              "e50": 65.45222423462327,
+              "e200": 63.268535218013,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 66.162,
-                "bottom": 65.803,
-                "time": 1797660000000
-              },
-              {
-                "dir": "bullish",
                 "top": 66.284,
                 "bottom": 65.103,
                 "time": 1797681600000
+              },
+              {
+                "dir": "bullish",
+                "top": 66.058,
+                "bottom": 65.148,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -2153,8 +2153,15 @@
                 "dir": "bullish",
                 "top": 60.669,
                 "bottom": 60.586,
-                "idx": 198,
+                "idx": 194,
                 "time": 1797336000000
+              },
+              {
+                "dir": "bullish",
+                "top": 66.12,
+                "bottom": 65.938,
+                "idx": 298,
+                "time": 1797710400000
               }
             ],
             "liquidity": {
@@ -2182,11 +2189,6 @@
               ],
               "equalLows": [
                 {
-                  "price": 60.9425,
-                  "count": 2,
-                  "time": 1797238800000
-                },
-                {
                   "price": 64.7735,
                   "count": 2,
                   "time": 1797498000000
@@ -2200,45 +2202,50 @@
                   "price": 65.80725,
                   "count": 3,
                   "time": 1797642000000
+                },
+                {
+                  "price": 65.12549999999999,
+                  "count": 2,
+                  "time": 1797681600000
                 }
               ]
             },
             "swingsRecent": [
               {
-                "idx": 288,
-                "price": 65.803,
-                "type": "low",
-                "time": 1797660000000
-              },
-              {
-                "idx": 290,
+                "idx": 286,
                 "price": 66.545,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 291,
+                "idx": 287,
                 "price": 65.816,
                 "type": "low",
                 "time": 1797670800000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 66.549,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 65.103,
                 "type": "low",
                 "time": 1797681600000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 66.216,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 65.148,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -2246,9 +2253,9 @@
         },
         "4h": {
           "smc": {
-            "price": 65.78,
-            "atr": 1.5608503215826786,
-            "atrPct": 2.37,
+            "price": 66.372,
+            "atr": 1.5635957067541533,
+            "atrPct": 2.36,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -2297,24 +2304,24 @@
               ]
             },
             "ema": {
-              "e20": 64.78125014090259,
-              "e50": 63.3888115429433,
-              "e200": 65.37690666571142,
+              "e20": 64.9742830073019,
+              "e50": 63.52395929911167,
+              "e200": 65.36758686074539,
               "stack": "mixed",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 64.091,
-                "bottom": 61.26,
-                "time": 1797422400000
-              },
-              {
-                "dir": "bullish",
                 "top": 65.132,
                 "bottom": 62.25,
                 "time": 1797537600000
+              },
+              {
+                "dir": "bullish",
+                "top": 66.284,
+                "bottom": 65.103,
+                "time": 1797681600000
               },
               {
                 "dir": "bearish",
@@ -2346,35 +2353,35 @@
                 "dir": "bearish",
                 "top": 82.021,
                 "bottom": 80.204,
-                "idx": 36,
+                "idx": 35,
                 "time": 1793894400000
               },
               {
                 "dir": "bearish",
                 "top": 78.84,
                 "bottom": 78.117,
-                "idx": 47,
+                "idx": 46,
                 "time": 1794052800000
               },
               {
                 "dir": "bearish",
                 "top": 77.109,
                 "bottom": 76.761,
-                "idx": 55,
+                "idx": 54,
                 "time": 1794168000000
               },
               {
                 "dir": "bearish",
                 "top": 68.301,
                 "bottom": 68.14,
-                "idx": 194,
+                "idx": 193,
                 "time": 1796169600000
               },
               {
                 "dir": "bullish",
                 "top": 64.635,
                 "bottom": 63.84,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               }
             ],
@@ -2416,40 +2423,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 280,
-                "price": 64.529,
-                "type": "high",
-                "time": 1797408000000
-              },
-              {
-                "idx": 282,
+                "idx": 281,
                 "price": 60.901,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 284,
+                "idx": 283,
                 "price": 66.786,
                 "type": "high",
                 "time": 1797465600000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 66.793,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 290,
+                "idx": 289,
                 "price": 62.156,
                 "type": "low",
                 "time": 1797552000000
               },
               {
-                "idx": 296,
+                "idx": 295,
                 "price": 67.235,
                 "type": "high",
                 "time": 1797638400000
+              },
+              {
+                "idx": 298,
+                "price": 65.103,
+                "type": "low",
+                "time": 1797681600000
               }
             ]
           },
@@ -2457,9 +2464,9 @@
         },
         "1D": {
           "smc": {
-            "price": 65.78,
+            "price": 66.372,
             "atr": 4.651945899666766,
-            "atrPct": 7.07,
+            "atrPct": 7.01,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -2508,9 +2515,9 @@
               ]
             },
             "ema": {
-              "e20": 63.211607031743235,
-              "e50": 67.06509595213997,
-              "e200": 66.39547943686004,
+              "e20": 63.26798798412419,
+              "e50": 67.08831163841448,
+              "e200": 66.40136998412373,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -2644,40 +2651,34 @@
     },
     {
       "symbol": "XRP",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 34842539.149749994,
-        "oiValue": 58649951.36884,
+        "turnover24h": 30301987.94198,
+        "oiValue": 59362249.79154,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
-        "fundingAnnualPct": 10.95,
-        "openInterestUsd": 58649951.36884,
-        "markPrice": 0.78754,
-        "change24hPct": 2.26
+        "fundingAnnualPct": 10.92,
+        "openInterestUsd": 59362249.79154,
+        "markPrice": 0.79377,
+        "change24hPct": 2.19
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.78754,
-            "atr": 0.006796777360103247,
-            "atrPct": 0.86,
+            "price": 0.79387,
+            "atr": 0.006227551047092236,
+            "atrPct": 0.78,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 0.79569,
-                "brokenAt": 1797667200000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 0.79261,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 0.75798,
-                  "brokenAt": 1797588000000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bearish",
@@ -2707,28 +2708,34 @@
                   "dir": "bullish",
                   "price": 0.79569,
                   "brokenAt": 1797667200000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 0.79261,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 0.7898094921696812,
-              "e50": 0.7788760293622206,
-              "e200": 0.7726945833046932,
+              "e20": 0.7907200114810926,
+              "e50": 0.7808921439707031,
+              "e200": 0.7736296237061127,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.77291,
-                "bottom": 0.76648,
-                "time": 1797624000000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.79856,
                 "bottom": 0.79261,
                 "time": 1797685200000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.79801,
+                "bottom": 0.78353,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -2760,36 +2767,36 @@
                 "dir": "bullish",
                 "top": 0.74332,
                 "bottom": 0.74262,
-                "idx": 238,
+                "idx": 234,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 0.7482,
                 "bottom": 0.74609,
-                "idx": 240,
+                "idx": 236,
                 "time": 1797487200000
               },
               {
                 "dir": "bullish",
                 "top": 0.75765,
                 "bottom": 0.75668,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 0.77831,
                 "bottom": 0.77153,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
-                "dir": "bearish",
-                "top": 0.79563,
-                "bottom": 0.78786,
+                "dir": "bullish",
+                "top": 0.79273,
+                "bottom": 0.79122,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -2840,40 +2847,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 283,
-                "price": 0.79445,
-                "type": "high",
-                "time": 1797642000000
-              },
-              {
-                "idx": 286,
+                "idx": 282,
                 "price": 0.79569,
                 "type": "high",
                 "time": 1797652800000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 0.80251,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 0.80065,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 295,
+                "idx": 291,
                 "price": 0.79261,
                 "type": "low",
                 "time": 1797685200000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 0.79986,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 0.78353,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -2881,9 +2888,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.78754,
-            "atr": 0.01513989683978628,
-            "atrPct": 1.92,
+            "price": 0.79387,
+            "atr": 0.014674189922687026,
+            "atrPct": 1.85,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -2932,9 +2939,9 @@
               ]
             },
             "ema": {
-              "e20": 0.7741451232133603,
-              "e50": 0.7736835501398032,
-              "e200": 0.8738126077863805,
+              "e20": 0.7762597826805686,
+              "e50": 0.7745784740165604,
+              "e200": 0.8728732123224755,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -2981,35 +2988,35 @@
                 "dir": "bearish",
                 "top": 0.92599,
                 "bottom": 0.90572,
-                "idx": 202,
+                "idx": 201,
                 "time": 1796284800000
               },
               {
                 "dir": "bearish",
                 "top": 0.84788,
                 "bottom": 0.83422,
-                "idx": 208,
+                "idx": 207,
                 "time": 1796371200000
               },
               {
                 "dir": "bullish",
                 "top": 0.74332,
                 "bottom": 0.73696,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 0.75377,
                 "bottom": 0.74505,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 0.78896,
                 "bottom": 0.78006,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               }
             ],
@@ -3061,37 +3068,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 274,
+                "idx": 273,
                 "price": 0.73154,
                 "type": "low",
                 "time": 1797321600000
               },
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 0.76177,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 0.71484,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 0.79212,
                 "type": "high",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.74776,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 0.80251,
                 "type": "high",
                 "time": 1797667200000
@@ -3102,9 +3109,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.78754,
+            "price": 0.79387,
             "atr": 0.04760979430222396,
-            "atrPct": 6.05,
+            "atrPct": 6,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -3153,9 +3160,9 @@
               ]
             },
             "ema": {
-              "e20": 0.8070636650302994,
-              "e50": 0.9338412763088993,
-              "e200": 1.1638961478916638,
+              "e20": 0.8076665221731565,
+              "e50": 0.934089511603017,
+              "e200": 1.1639591329662908,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -3322,23 +3329,23 @@
       "symbol": "SUI",
       "bias": "bullish",
       "liquidity": {
-        "turnover24h": 4429346.255613,
-        "oiValue": 12539599.998143999,
+        "turnover24h": 4554829.455793002,
+        "oiValue": 12958594.2314,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 12539599.998143999,
-        "markPrice": 0.59856,
-        "change24hPct": 2.08
+        "openInterestUsd": 12958594.2314,
+        "markPrice": 0.60836,
+        "change24hPct": 2.59
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.59856,
-            "atr": 0.006329004978610595,
-            "atrPct": 1.06,
+            "price": 0.60831,
+            "atr": 0.005888097791855037,
+            "atrPct": 0.97,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -3387,24 +3394,24 @@
               ]
             },
             "ema": {
-              "e20": 0.6033104486862777,
-              "e50": 0.5887554641332475,
-              "e200": 0.5738785458453419,
+              "e20": 0.6040518192052855,
+              "e50": 0.5912188897141655,
+              "e200": 0.5752878571782214,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.56196,
-                "bottom": 0.55584,
-                "time": 1797598800000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.58598,
                 "bottom": 0.58143,
                 "time": 1797624000000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.60202,
+                "bottom": 0.59217,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -3436,36 +3443,36 @@
                 "dir": "bullish",
                 "top": 0.57812,
                 "bottom": 0.57669,
-                "idx": 275,
+                "idx": 271,
                 "time": 1797613200000
               },
               {
                 "dir": "bullish",
                 "top": 0.58759,
                 "bottom": 0.58598,
-                "idx": 280,
+                "idx": 276,
                 "time": 1797631200000
               },
               {
                 "dir": "bullish",
                 "top": 0.59721,
                 "bottom": 0.59151,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
                 "dir": "bearish",
                 "top": 0.61212,
                 "bottom": 0.60723,
-                "idx": 297,
+                "idx": 293,
                 "time": 1797692400000
               },
               {
-                "dir": "bearish",
-                "top": 0.60606,
-                "bottom": 0.60234,
-                "idx": 298,
-                "time": 1797696000000
+                "dir": "bullish",
+                "top": 0.60738,
+                "bottom": 0.6032,
+                "idx": 300,
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -3516,40 +3523,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 268,
-                "price": 0.55741,
-                "type": "low",
-                "time": 1797588000000
-              },
-              {
-                "idx": 271,
+                "idx": 267,
                 "price": 0.55584,
                 "type": "low",
                 "time": 1797598800000
               },
               {
-                "idx": 278,
+                "idx": 274,
                 "price": 0.58143,
                 "type": "low",
                 "time": 1797624000000
               },
               {
-                "idx": 279,
+                "idx": 275,
                 "price": 0.59593,
                 "type": "high",
                 "time": 1797627600000
               },
               {
-                "idx": 284,
+                "idx": 280,
                 "price": 0.61302,
                 "type": "high",
                 "time": 1797645600000
               },
               {
-                "idx": 291,
+                "idx": 287,
                 "price": 0.62466,
                 "type": "high",
                 "time": 1797670800000
+              },
+              {
+                "idx": 295,
+                "price": 0.59217,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -3557,9 +3564,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.59856,
-            "atr": 0.014451460854445217,
-            "atrPct": 2.41,
+            "price": 0.60831,
+            "atr": 0.014197836098901866,
+            "atrPct": 2.33,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -3608,9 +3615,9 @@
               ]
             },
             "ema": {
-              "e20": 0.5800845767346932,
-              "e50": 0.573955535108482,
-              "e200": 0.643192931929319,
+              "e20": 0.5830458642112085,
+              "e50": 0.5754222351844964,
+              "e200": 0.6428046827689473,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -3657,35 +3664,35 @@
                 "dir": "bullish",
                 "top": 0.54593,
                 "bottom": 0.5371,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 0.5554,
                 "bottom": 0.54904,
-                "idx": 287,
+                "idx": 286,
                 "time": 1797508800000
               },
               {
                 "dir": "bullish",
                 "top": 0.5733,
                 "bottom": 0.56485,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 0.58143,
                 "bottom": 0.57856,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bearish",
                 "top": 0.61431,
-                "bottom": 0.60234,
-                "idx": 300,
+                "bottom": 0.60373,
+                "idx": 299,
                 "time": 1797696000000
               }
             ],
@@ -3732,37 +3739,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 274,
+                "idx": 273,
                 "price": 0.53178,
                 "type": "low",
                 "time": 1797321600000
               },
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 0.55465,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 0.51216,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 0.58242,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.55584,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 0.62466,
                 "type": "high",
                 "time": 1797667200000
@@ -3773,9 +3780,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.59856,
+            "price": 0.60831,
             "atr": 0.04170957090184153,
-            "atrPct": 6.97,
+            "atrPct": 6.86,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -3824,9 +3831,9 @@
               ]
             },
             "ema": {
-              "e20": 0.5956704683734537,
-              "e50": 0.6827872954730285,
-              "e200": 0.817894170733192,
+              "e20": 0.5965990398020251,
+              "e50": 0.683169648414205,
+              "e200": 0.8179911856585652,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -3993,38 +4000,32 @@
       "symbol": "LINK",
       "bias": "bearish",
       "liquidity": {
-        "turnover24h": 4708819.37655,
-        "oiValue": 26449999.75114,
+        "turnover24h": 4005082.9492299985,
+        "oiValue": 26486410.28179999,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 26449999.75114,
-        "markPrice": 7.8911,
-        "change24hPct": 1.56
+        "openInterestUsd": 26486410.28179999,
+        "markPrice": 7.8953,
+        "change24hPct": 0.62
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 7.8877,
-            "atr": 0.0725202922507876,
-            "atrPct": 0.92,
+            "price": 7.8942,
+            "atr": 0.06762165157860874,
+            "atrPct": 0.86,
             "structure": {
               "trend": "down",
               "lastBreak": {
-                "kind": "CHoCH",
+                "kind": "BOS",
                 "dir": "bearish",
-                "price": 7.9495,
-                "brokenAt": 1797681600000
+                "price": 7.9332,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bullish",
-                  "price": 7.6147,
-                  "brokenAt": 1797577200000
-                },
                 {
                   "kind": "CHoCH",
                   "dir": "bearish",
@@ -4054,28 +4055,34 @@
                   "dir": "bearish",
                   "price": 7.9495,
                   "brokenAt": 1797681600000
+                },
+                {
+                  "kind": "BOS",
+                  "dir": "bearish",
+                  "price": 7.9332,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 7.921971339102985,
-              "e50": 7.759885101513677,
-              "e200": 7.430089671558404,
+              "e20": 7.910813978681721,
+              "e50": 7.778721654461741,
+              "e200": 7.447045190071195,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 8.014,
-                "bottom": 7.9563,
-                "time": 1797660000000
+                "top": 7.9766,
+                "bottom": 7.8306,
+                "time": 1797699600000
               },
               {
                 "dir": "bullish",
-                "top": 8.0159,
-                "bottom": 7.974,
-                "time": 1797678000000
+                "top": 7.915,
+                "bottom": 7.8536,
+                "time": 1797706800000
               },
               {
                 "dir": "bearish",
@@ -4105,38 +4112,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 7.135,
-                "bottom": 7.07,
-                "idx": 237,
-                "time": 1797476400000
-              },
-              {
-                "dir": "bullish",
                 "top": 7.2418,
                 "bottom": 7.1452,
-                "idx": 238,
+                "idx": 234,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 7.3531,
                 "bottom": 7.3444,
-                "idx": 240,
+                "idx": 236,
                 "time": 1797487200000
               },
               {
                 "dir": "bullish",
                 "top": 7.6239,
                 "bottom": 7.5594,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bearish",
                 "top": 7.949,
-                "bottom": 7.888,
-                "idx": 300,
+                "bottom": 7.9118,
+                "idx": 296,
                 "time": 1797703200000
+              },
+              {
+                "dir": "bullish",
+                "top": 7.8936,
+                "bottom": 7.8756,
+                "idx": 300,
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -4164,11 +4171,6 @@
               ],
               "equalLows": [
                 {
-                  "price": 7.1643875,
-                  "count": 4,
-                  "time": 1796947200000
-                },
-                {
                   "price": 7.17015,
                   "count": 2,
                   "time": 1797080400000
@@ -4182,45 +4184,50 @@
                   "price": 7.9457,
                   "count": 2,
                   "time": 1797656400000
+                },
+                {
+                  "price": 7.83095,
+                  "count": 2,
+                  "time": 1797699600000
                 }
               ]
             },
             "swingsRecent": [
               {
-                "idx": 287,
-                "price": 8.0319,
-                "type": "high",
-                "time": 1797656400000
-              },
-              {
-                "idx": 287,
-                "price": 7.9419,
-                "type": "low",
-                "time": 1797656400000
-              },
-              {
-                "idx": 290,
+                "idx": 286,
                 "price": 8.0331,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 7.9495,
                 "type": "low",
                 "time": 1797667200000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 7.9332,
                 "type": "low",
                 "time": 1797681600000
               },
               {
-                "idx": 296,
+                "idx": 292,
                 "price": 8.0275,
                 "type": "high",
                 "time": 1797688800000
+              },
+              {
+                "idx": 295,
+                "price": 7.8306,
+                "type": "low",
+                "time": 1797699600000
+              },
+              {
+                "idx": 298,
+                "price": 7.8313,
+                "type": "low",
+                "time": 1797710400000
               }
             ]
           },
@@ -4228,9 +4235,9 @@
         },
         "4h": {
           "smc": {
-            "price": 7.8877,
-            "atr": 0.16783327915615148,
-            "atrPct": 2.13,
+            "price": 7.8942,
+            "atr": 0.16318804492466968,
+            "atrPct": 2.07,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -4279,9 +4286,9 @@
               ]
             },
             "ema": {
-              "e20": 7.639385429919749,
-              "e50": 7.465244453628544,
-              "e200": 8.292432537458058,
+              "e20": 7.661292486480699,
+              "e50": 7.481034288860624,
+              "e200": 8.287483412505894,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -4328,35 +4335,35 @@
                 "dir": "bearish",
                 "top": 8.1691,
                 "bottom": 7.5969,
-                "idx": 212,
+                "idx": 211,
                 "time": 1796428800000
               },
               {
                 "dir": "bullish",
                 "top": 6.9223,
                 "bottom": 6.889,
-                "idx": 284,
+                "idx": 283,
                 "time": 1797465600000
               },
               {
                 "dir": "bullish",
                 "top": 7.2418,
                 "bottom": 6.9646,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 7.3681,
                 "bottom": 7.278,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 7.6882,
                 "bottom": 7.6133,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               }
             ],
@@ -4403,37 +4410,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 276,
+                "idx": 275,
                 "price": 7.189,
                 "type": "high",
                 "time": 1797350400000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 6.7088,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 7.673,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 7.4198,
                 "type": "low",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 7.4792,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 296,
+                "idx": 295,
                 "price": 8.0833,
                 "type": "high",
                 "time": 1797638400000
@@ -4444,7 +4451,7 @@
         },
         "1D": {
           "smc": {
-            "price": 7.8877,
+            "price": 7.8942,
             "atr": 0.502821233764171,
             "atrPct": 6.37,
             "structure": {
@@ -4495,9 +4502,9 @@
               ]
             },
             "ema": {
-              "e20": 7.7355938606704,
-              "e50": 8.80648446516963,
-              "e200": 9.803073877462882,
+              "e20": 7.736212908289447,
+              "e50": 8.806739367130413,
+              "e200": 9.803138554079798,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -4657,40 +4664,34 @@
     },
     {
       "symbol": "DOGE",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 8431540.859972,
-        "oiValue": 21291281.42086,
+        "turnover24h": 8396251.143863998,
+        "oiValue": 21981101.980187997,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 21291281.42086,
-        "markPrice": 0.049481,
-        "change24hPct": 3.96
+        "openInterestUsd": 21981101.980187997,
+        "markPrice": 0.049974,
+        "change24hPct": 3.73
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.049468,
-            "atr": 0.0005073860470057439,
-            "atrPct": 1.03,
+            "price": 0.049982,
+            "atr": 0.000477713619036667,
+            "atrPct": 0.96,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 0.049963,
-                "brokenAt": 1797678000000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 0.049788,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 0.045465,
-                  "brokenAt": 1797570000000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bearish",
@@ -4720,28 +4721,34 @@
                   "dir": "bullish",
                   "price": 0.049963,
                   "brokenAt": 1797678000000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 0.049788,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 0.04944483407457758,
-              "e50": 0.04817888540664088,
-              "e200": 0.04717954284380041,
+              "e20": 0.04959762230760044,
+              "e50": 0.048434331570402105,
+              "e200": 0.04729219038530491,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.049697,
-                "bottom": 0.049295,
-                "time": 1797652800000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.050223,
                 "bottom": 0.049788,
                 "time": 1797681600000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.050215,
+                "bottom": 0.049285,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -4771,38 +4778,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 0.047362,
-                "bottom": 0.047241,
-                "idx": 277,
-                "time": 1797620400000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.047709,
                 "bottom": 0.047577,
-                "idx": 280,
+                "idx": 276,
                 "time": 1797631200000
               },
               {
                 "dir": "bullish",
                 "top": 0.048683,
                 "bottom": 0.04806,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
                 "dir": "bullish",
                 "top": 0.049315,
                 "bottom": 0.04896,
-                "idx": 284,
+                "idx": 280,
                 "time": 1797645600000
               },
               {
                 "dir": "bearish",
                 "top": 0.050159,
-                "bottom": 0.049528,
-                "idx": 300,
+                "bottom": 0.049794,
+                "idx": 296,
                 "time": 1797703200000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.049964,
+                "bottom": 0.049836,
+                "idx": 300,
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -4853,40 +4860,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
-                "price": 0.048462,
-                "type": "high",
-                "time": 1797627600000
-              },
-              {
-                "idx": 284,
+                "idx": 280,
                 "price": 0.049963,
                 "type": "high",
                 "time": 1797645600000
               },
               {
-                "idx": 287,
+                "idx": 283,
                 "price": 0.049206,
                 "type": "low",
                 "time": 1797656400000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 0.050603,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 0.049788,
                 "type": "low",
                 "time": 1797681600000
               },
               {
-                "idx": 298,
+                "idx": 294,
                 "price": 0.0505,
                 "type": "high",
                 "time": 1797696000000
+              },
+              {
+                "idx": 295,
+                "price": 0.049285,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -4894,9 +4901,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.049468,
-            "atr": 0.00111670577296645,
-            "atrPct": 2.26,
+            "price": 0.049982,
+            "atr": 0.0010828696463199244,
+            "atrPct": 2.17,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -4945,9 +4952,9 @@
               ]
             },
             "ema": {
-              "e20": 0.047611016383484035,
-              "e50": 0.047299127559702434,
-              "e200": 0.0534843896708762,
+              "e20": 0.04786655223811825,
+              "e50": 0.04741733890575295,
+              "e200": 0.05344184165784649,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -4994,44 +5001,44 @@
                 "dir": "bullish",
                 "top": 0.04537,
                 "bottom": 0.045022,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 0.046535,
                 "bottom": 0.046194,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 0.047325,
                 "bottom": 0.046912,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 0.047901,
                 "bottom": 0.04774,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               },
               {
                 "dir": "bullish",
                 "top": 0.049206,
                 "bottom": 0.048462,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               }
             ],
             "liquidity": {
               "equalHighs": [
                 {
-                  "price": 0.076348,
+                  "price": 0.0762795,
                   "count": 2,
-                  "time": 1793404800000
+                  "time": 1793476800000
                 },
                 {
                   "price": 0.0666215,
@@ -5054,37 +5061,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 0.045927,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 0.04257,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 0.047983,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 0.04536,
                 "type": "low",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.045299,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 0.050603,
                 "type": "high",
                 "time": 1797667200000
@@ -5095,9 +5102,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.049468,
+            "price": 0.049982,
             "atr": 0.003292558496761222,
-            "atrPct": 6.66,
+            "atrPct": 6.59,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -5146,9 +5153,9 @@
               ]
             },
             "ema": {
-              "e20": 0.04947836256279596,
-              "e50": 0.057325705394963934,
-              "e200": 0.07520316678824815,
+              "e20": 0.04952731494374834,
+              "e50": 0.05734586225770903,
+              "e200": 0.07520828121610885,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -5310,23 +5317,23 @@
       "symbol": "ENA",
       "bias": "bullish",
       "liquidity": {
-        "turnover24h": 21475373.22713,
-        "oiValue": 44628196.27336,
+        "turnover24h": 26248930.763269994,
+        "oiValue": 50056842.71168,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 44628196.27336,
-        "markPrice": 0.12614,
-        "change24hPct": 9.27
+        "openInterestUsd": 50056842.71168,
+        "markPrice": 0.13664,
+        "change24hPct": 12.32
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.12613,
-            "atr": 0.002162095137095201,
-            "atrPct": 1.71,
+            "price": 0.1367,
+            "atr": 0.0028428825209523964,
+            "atrPct": 2.08,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -5375,24 +5382,24 @@
               ]
             },
             "ema": {
-              "e20": 0.1233967921047034,
-              "e50": 0.1191429344862361,
-              "e200": 0.10803826154620992,
+              "e20": 0.12682446357752097,
+              "e50": 0.12127471562410386,
+              "e200": 0.10906976760910947,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.12376,
-                "bottom": 0.12157,
-                "time": 1797652800000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.12345,
                 "bottom": 0.12273,
                 "time": 1797678000000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.12679,
+                "bottom": 0.12408,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -5422,38 +5429,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 0.10955,
-                "bottom": 0.108,
-                "idx": 243,
-                "time": 1797498000000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.1127,
                 "bottom": 0.11167,
-                "idx": 246,
+                "idx": 242,
                 "time": 1797508800000
               },
               {
                 "dir": "bullish",
                 "top": 0.11757,
                 "bottom": 0.1162,
-                "idx": 278,
+                "idx": 274,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 0.12285,
                 "bottom": 0.12199,
-                "idx": 289,
+                "idx": 285,
                 "time": 1797663600000
               },
               {
                 "dir": "bullish",
                 "top": 0.12423,
                 "bottom": 0.12345,
-                "idx": 295,
+                "idx": 291,
                 "time": 1797685200000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.1358,
+                "bottom": 0.13008,
+                "idx": 300,
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -5504,40 +5511,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 273,
-                "price": 0.11261,
-                "type": "low",
-                "time": 1797606000000
-              },
-              {
-                "idx": 280,
+                "idx": 276,
                 "price": 0.12393,
                 "type": "high",
                 "time": 1797631200000
               },
               {
-                "idx": 284,
+                "idx": 280,
                 "price": 0.12511,
                 "type": "high",
                 "time": 1797645600000
               },
               {
-                "idx": 287,
+                "idx": 283,
                 "price": 0.12113,
                 "type": "low",
                 "time": 1797656400000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 0.12273,
                 "type": "low",
                 "time": 1797678000000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 0.1286,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 0.12408,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -5545,9 +5552,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.12613,
-            "atr": 0.0041279843810622325,
-            "atrPct": 3.27,
+            "price": 0.1367,
+            "atr": 0.004917924272071022,
+            "atrPct": 3.6,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -5596,9 +5603,9 @@
               ]
             },
             "ema": {
-              "e20": 0.11623401063360649,
-              "e50": 0.1086727983921108,
-              "e200": 0.11286269000912791,
+              "e20": 0.11830120236464656,
+              "e50": 0.10982353025620388,
+              "e200": 0.11305143584831666,
               "stack": "mixed",
               "priceVsE200": "above"
             },
@@ -5645,35 +5652,35 @@
                 "dir": "bullish",
                 "top": 0.105,
                 "bottom": 0.10247,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 0.10719,
                 "bottom": 0.10542,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 0.1124,
                 "bottom": 0.10943,
-                "idx": 287,
+                "idx": 286,
                 "time": 1797508800000
               },
               {
                 "dir": "bullish",
                 "top": 0.11757,
                 "bottom": 0.11708,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 0.11998,
                 "bottom": 0.118,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               }
             ],
@@ -5715,37 +5722,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 0.10783,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 278,
+                "idx": 277,
                 "price": 0.09459,
                 "type": "low",
                 "time": 1797379200000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 0.095414,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 0.11984,
                 "type": "high",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.11261,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 296,
+                "idx": 295,
                 "price": 0.12511,
                 "type": "high",
                 "time": 1797638400000
@@ -5756,9 +5763,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.12613,
-            "atr": 0.01124281100771296,
-            "atrPct": 8.91,
+            "price": 0.1367,
+            "atr": 0.01196281100771296,
+            "atrPct": 8.75,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -5807,11 +5814,11 @@
               ]
             },
             "ema": {
-              "e20": 0.10645959811008751,
-              "e50": 0.1214533823906441,
-              "e200": 0.13289126255944286,
+              "e20": 0.10746626477675417,
+              "e50": 0.12186789219456566,
+              "e200": 0.1329964366887961,
               "stack": "bearish",
-              "priceVsE200": "below"
+              "priceVsE200": "above"
             },
             "orderBlocks": [
               {
@@ -5854,24 +5861,17 @@
             "fvgs": [
               {
                 "dir": "bearish",
+                "top": 0.16003,
+                "bottom": 0.15885,
+                "idx": 259,
+                "time": 1794096000000
+              },
+              {
+                "dir": "bearish",
                 "top": 0.14268,
                 "bottom": 0.14249,
                 "idx": 264,
                 "time": 1794528000000
-              },
-              {
-                "dir": "bearish",
-                "top": 0.13663,
-                "bottom": 0.13497,
-                "idx": 265,
-                "time": 1794614400000
-              },
-              {
-                "dir": "bearish",
-                "top": 0.13158,
-                "bottom": 0.12221,
-                "idx": 266,
-                "time": 1794700800000
               },
               {
                 "dir": "bullish",
@@ -5951,38 +5951,32 @@
       "symbol": "AAVE",
       "bias": "bearish",
       "liquidity": {
-        "turnover24h": 12222557.320100002,
-        "oiValue": 41025384.534660004,
+        "turnover24h": 10867982.781619988,
+        "oiValue": 41742434.76508,
         "tier": "low"
       },
       "derivs": {
-        "fundingHourlyPct": -0.00195,
-        "fundingAnnualPct": -17.1,
-        "openInterestUsd": 41025384.534660004,
-        "markPrice": 94.863,
+        "fundingHourlyPct": -0.00238,
+        "fundingAnnualPct": -20.87,
+        "openInterestUsd": 41742434.76508,
+        "markPrice": 95.951,
         "change24hPct": -0.73
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 94.842,
-            "atr": 0.9302552341553694,
-            "atrPct": 0.98,
+            "price": 95.951,
+            "atr": 0.83887746437493,
+            "atrPct": 0.87,
             "structure": {
               "trend": "down",
               "lastBreak": {
-                "kind": "CHoCH",
+                "kind": "BOS",
                 "dir": "bearish",
-                "price": 95.574,
-                "brokenAt": 1797681600000
+                "price": 95.563,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "CHoCH",
-                  "dir": "bullish",
-                  "price": 92.755,
-                  "brokenAt": 1797580800000
-                },
                 {
                   "kind": "CHoCH",
                   "dir": "bearish",
@@ -6012,28 +6006,34 @@
                   "dir": "bearish",
                   "price": 95.574,
                   "brokenAt": 1797681600000
+                },
+                {
+                  "kind": "BOS",
+                  "dir": "bearish",
+                  "price": 95.563,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 95.71847445281375,
-              "e50": 94.41914674853481,
-              "e200": 91.03752212072595,
+              "e20": 95.75323217287409,
+              "e50": 94.6262706306307,
+              "e200": 91.26564521019382,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 96.354,
-                "bottom": 95.965,
-                "time": 1797663600000
-              },
-              {
-                "dir": "bullish",
                 "top": 96.963,
                 "bottom": 95.987,
                 "time": 1797678000000
+              },
+              {
+                "dir": "bullish",
+                "top": 96.016,
+                "bottom": 94.398,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -6065,36 +6065,36 @@
                 "dir": "bullish",
                 "top": 94.797,
                 "bottom": 93.642,
-                "idx": 275,
+                "idx": 271,
                 "time": 1797613200000
               },
               {
                 "dir": "bearish",
                 "top": 98.41,
                 "bottom": 97.626,
-                "idx": 285,
+                "idx": 281,
                 "time": 1797649200000
               },
               {
                 "dir": "bearish",
                 "top": 97.544,
                 "bottom": 97.237,
-                "idx": 286,
+                "idx": 282,
                 "time": 1797652800000
               },
               {
                 "dir": "bearish",
                 "top": 96.993,
                 "bottom": 96.669,
-                "idx": 287,
+                "idx": 283,
                 "time": 1797656400000
               },
               {
-                "dir": "bearish",
-                "top": 95.413,
-                "bottom": 94.932,
+                "dir": "bullish",
+                "top": 95.826,
+                "bottom": 95.718,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -6145,40 +6145,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
-                "price": 94.176,
-                "type": "low",
-                "time": 1797627600000
-              },
-              {
-                "idx": 284,
+                "idx": 280,
                 "price": 99.97,
                 "type": "high",
                 "time": 1797645600000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 96.813,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 95.574,
                 "type": "low",
                 "time": 1797667200000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 96.963,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 95.563,
                 "type": "low",
                 "time": 1797681600000
+              },
+              {
+                "idx": 295,
+                "price": 94.398,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -6186,9 +6186,9 @@
         },
         "4h": {
           "smc": {
-            "price": 94.842,
-            "atr": 2.210817404848281,
-            "atrPct": 2.33,
+            "price": 95.951,
+            "atr": 2.1395447330893544,
+            "atrPct": 2.23,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -6237,9 +6237,9 @@
               ]
             },
             "ema": {
-              "e20": 93.16446386007792,
-              "e50": 90.97507110454565,
-              "e200": 97.25175858681614,
+              "e20": 93.47198430877837,
+              "e50": 91.18863291854927,
+              "e200": 97.24373160052404,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -6286,35 +6286,35 @@
                 "dir": "bullish",
                 "top": 86.179,
                 "bottom": 85.392,
-                "idx": 284,
+                "idx": 283,
                 "time": 1797465600000
               },
               {
                 "dir": "bullish",
                 "top": 89.495,
                 "bottom": 86.32,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 91.589,
                 "bottom": 90.215,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 93.449,
                 "bottom": 93.07,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 94.176,
                 "bottom": 94.171,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               }
             ],
@@ -6366,37 +6366,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
+                "idx": 278,
                 "price": 87.938,
                 "type": "high",
                 "time": 1797393600000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 83.106,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 94.88,
                 "type": "high",
                 "time": 1797537600000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 91.217,
                 "type": "low",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 90.896,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 296,
+                "idx": 295,
                 "price": 99.97,
                 "type": "high",
                 "time": 1797638400000
@@ -6407,9 +6407,9 @@
         },
         "1D": {
           "smc": {
-            "price": 94.842,
+            "price": 95.951,
             "atr": 7.095528011647294,
-            "atrPct": 7.48,
+            "atrPct": 7.39,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -6458,9 +6458,9 @@
               ]
             },
             "ema": {
-              "e20": 91.67915453991876,
-              "e50": 102.4878870527672,
-              "e200": 111.3628091972072,
+              "e20": 91.7847735875378,
+              "e50": 102.53137724884564,
+              "e200": 111.37384402307785,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -6632,38 +6632,32 @@
       "symbol": "TAO",
       "bias": "bearish",
       "liquidity": {
-        "turnover24h": 12926220.7073,
-        "oiValue": 25319769.2604,
+        "turnover24h": 12838629.153880008,
+        "oiValue": 25211862.136419997,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 25319769.2604,
-        "markPrice": 178.7,
-        "change24hPct": 8.98
+        "openInterestUsd": 25211862.136419997,
+        "markPrice": 178.63,
+        "change24hPct": 8.54
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 178.71,
-            "atr": 2.622477523991612,
-            "atrPct": 1.47,
+            "price": 178.65,
+            "atr": 2.3647533354157737,
+            "atrPct": 1.32,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 165.6,
-                "brokenAt": 1797692400000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 178.4,
+                "brokenAt": 1797710400000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bullish",
-                  "price": 162.58,
-                  "brokenAt": 1797537600000
-                },
                 {
                   "kind": "CHoCH",
                   "dir": "bearish",
@@ -6693,28 +6687,34 @@
                   "dir": "bullish",
                   "price": 165.6,
                   "brokenAt": 1797692400000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 178.4,
+                  "brokenAt": 1797710400000
                 }
               ]
             },
             "ema": {
-              "e20": 175.8048102095671,
-              "e50": 168.75894554408112,
-              "e200": 157.30282042002125,
+              "e20": 176.52057056809792,
+              "e50": 170.1155063510019,
+              "e200": 158.07359712723732,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 165.28,
-                "bottom": 161.41,
-                "time": 1797620400000
-              },
-              {
-                "dir": "bullish",
                 "top": 180.89,
                 "bottom": 178.4,
                 "time": 1797688800000
+              },
+              {
+                "dir": "bullish",
+                "top": 177.67,
+                "bottom": 176.1,
+                "time": 1797710400000
               },
               {
                 "dir": "bearish",
@@ -6744,38 +6744,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 171.45,
-                "bottom": 170.67,
-                "idx": 287,
-                "time": 1797656400000
-              },
-              {
-                "dir": "bullish",
                 "top": 172.26,
                 "bottom": 172.15,
-                "idx": 288,
+                "idx": 284,
                 "time": 1797660000000
               },
               {
                 "dir": "bullish",
                 "top": 174.91,
                 "bottom": 174.15,
-                "idx": 289,
+                "idx": 285,
                 "time": 1797663600000
               },
               {
                 "dir": "bullish",
                 "top": 175.25,
                 "bottom": 175.05,
-                "idx": 290,
+                "idx": 286,
                 "time": 1797667200000
               },
               {
                 "dir": "bearish",
                 "top": 180.41,
-                "bottom": 178.95,
-                "idx": 300,
+                "bottom": 179.28,
+                "idx": 296,
                 "time": 1797703200000
+              },
+              {
+                "dir": "bullish",
+                "top": 178.26,
+                "bottom": 177.67,
+                "idx": 300,
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -6826,40 +6826,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 269,
-                "price": 159.12,
-                "type": "high",
-                "time": 1797591600000
-              },
-              {
-                "idx": 271,
+                "idx": 267,
                 "price": 155.3,
                 "type": "low",
                 "time": 1797598800000
               },
               {
-                "idx": 278,
+                "idx": 274,
                 "price": 160.82,
                 "type": "low",
                 "time": 1797624000000
               },
               {
-                "idx": 279,
+                "idx": 275,
                 "price": 165.6,
                 "type": "high",
                 "time": 1797627600000
               },
               {
-                "idx": 296,
+                "idx": 292,
                 "price": 178.4,
                 "type": "low",
                 "time": 1797688800000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 182.9,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 298,
+                "price": 176.1,
+                "type": "low",
+                "time": 1797710400000
               }
             ]
           },
@@ -6867,24 +6867,18 @@
         },
         "4h": {
           "smc": {
-            "price": 178.71,
-            "atr": 5.077391632074732,
-            "atrPct": 2.84,
+            "price": 178.65,
+            "atr": 4.984108556121588,
+            "atrPct": 2.79,
             "structure": {
-              "trend": "down",
+              "trend": "up",
               "lastBreak": {
                 "kind": "CHoCH",
-                "dir": "bearish",
-                "price": 158.16,
-                "brokenAt": 1797595200000
+                "dir": "bullish",
+                "price": 164.9,
+                "brokenAt": 1797681600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bullish",
-                  "price": 149.08,
-                  "brokenAt": 1797148800000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bullish",
@@ -6914,13 +6908,19 @@
                   "dir": "bearish",
                   "price": 158.16,
                   "brokenAt": 1797595200000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bullish",
+                  "price": 164.9,
+                  "brokenAt": 1797681600000
                 }
               ]
             },
             "ema": {
-              "e20": 165.28414317313627,
-              "e50": 158.33341649273083,
-              "e200": 172.1256458731343,
+              "e20": 166.4528188800034,
+              "e50": 159.08455781183034,
+              "e200": 172.1600904630966,
               "stack": "mixed",
               "priceVsE200": "above"
             },
@@ -6939,12 +6939,6 @@
               },
               {
                 "dir": "bearish",
-                "top": 160.18,
-                "bottom": 150.16,
-                "time": 1797249600000
-              },
-              {
-                "dir": "bearish",
                 "top": 148.59,
                 "bottom": 141.28,
                 "time": 1797321600000
@@ -6960,6 +6954,12 @@
                 "top": 164.89,
                 "bottom": 159.7,
                 "time": 1797523200000
+              },
+              {
+                "dir": "bearish",
+                "top": 182.9,
+                "bottom": 178.4,
+                "time": 1797681600000
               }
             ],
             "fvgs": [
@@ -6967,35 +6967,35 @@
                 "dir": "bearish",
                 "top": 205.86,
                 "bottom": 198.69,
-                "idx": 90,
+                "idx": 89,
                 "time": 1794672000000
               },
               {
                 "dir": "bullish",
                 "top": 154.18,
                 "bottom": 152.12,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 160.75,
                 "bottom": 159.59,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 169.87,
                 "bottom": 165.6,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               },
               {
                 "dir": "bullish",
                 "top": 175.25,
                 "bottom": 170.67,
-                "idx": 298,
+                "idx": 297,
                 "time": 1797667200000
               }
             ],
@@ -7047,40 +7047,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 275,
-                "price": 150.33,
-                "type": "high",
-                "time": 1797336000000
-              },
-              {
-                "idx": 280,
+                "idx": 279,
                 "price": 153.01,
                 "type": "high",
                 "time": 1797408000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 145.66,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 164.9,
                 "type": "high",
                 "time": 1797537600000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 158.16,
                 "type": "low",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 155.3,
                 "type": "low",
                 "time": 1797595200000
+              },
+              {
+                "idx": 298,
+                "price": 182.9,
+                "type": "high",
+                "time": 1797681600000
               }
             ]
           },
@@ -7088,9 +7088,9 @@
         },
         "1D": {
           "smc": {
-            "price": 178.71,
+            "price": 178.65,
             "atr": 12.83648844306272,
-            "atrPct": 7.18,
+            "atrPct": 7.19,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -7139,9 +7139,9 @@
               ]
             },
             "ema": {
-              "e20": 161.57407332709232,
-              "e50": 184.1635127566211,
-              "e200": 224.1972332240763,
+              "e20": 161.56835904137802,
+              "e50": 184.16115981544462,
+              "e200": 224.19663620915094,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -7294,23 +7294,23 @@
       "symbol": "ONDO",
       "bias": "bullish",
       "liquidity": {
-        "turnover24h": 2451277.1540000006,
-        "oiValue": 8326491.65922,
+        "turnover24h": 1994748.9166800003,
+        "oiValue": 8476556.262799999,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 8326491.65922,
-        "markPrice": 0.22017,
-        "change24hPct": 1.75
+        "openInterestUsd": 8476556.262799999,
+        "markPrice": 0.22315,
+        "change24hPct": 2.66
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.22008,
-            "atr": 0.0020971457571829937,
-            "atrPct": 0.95,
+            "price": 0.2232,
+            "atr": 0.0019710577244669257,
+            "atrPct": 0.88,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -7359,24 +7359,24 @@
               ]
             },
             "ema": {
-              "e20": 0.22050213810140137,
-              "e50": 0.21605998010462524,
-              "e200": 0.21401288942062793,
+              "e20": 0.22107565383661318,
+              "e50": 0.21696687129062925,
+              "e200": 0.21434937473761498,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.20393,
-                "bottom": 0.20275,
-                "time": 1797598800000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.2159,
                 "bottom": 0.21378,
                 "time": 1797620400000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.22161,
+                "bottom": 0.21837,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -7408,36 +7408,36 @@
                 "dir": "bullish",
                 "top": 0.21014,
                 "bottom": 0.20887,
-                "idx": 275,
+                "idx": 271,
                 "time": 1797613200000
               },
               {
                 "dir": "bullish",
                 "top": 0.21452,
                 "bottom": 0.21181,
-                "idx": 276,
+                "idx": 272,
                 "time": 1797616800000
               },
               {
                 "dir": "bullish",
                 "top": 0.21982,
                 "bottom": 0.21768,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
                 "dir": "bearish",
                 "top": 0.22417,
                 "bottom": 0.22352,
-                "idx": 293,
+                "idx": 289,
                 "time": 1797678000000
               },
               {
-                "dir": "bearish",
-                "top": 0.22123,
-                "bottom": 0.22008,
+                "dir": "bullish",
+                "top": 0.22267,
+                "bottom": 0.22136,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -7488,40 +7488,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 276,
-                "price": 0.21724,
-                "type": "high",
-                "time": 1797616800000
-              },
-              {
-                "idx": 278,
+                "idx": 274,
                 "price": 0.21359,
                 "type": "low",
                 "time": 1797624000000
               },
               {
-                "idx": 279,
+                "idx": 275,
                 "price": 0.21997,
                 "type": "high",
                 "time": 1797627600000
               },
               {
-                "idx": 284,
+                "idx": 280,
                 "price": 0.22543,
                 "type": "high",
                 "time": 1797645600000
               },
               {
-                "idx": 291,
+                "idx": 287,
                 "price": 0.22608,
                 "type": "high",
                 "time": 1797670800000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 0.22263,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 0.21837,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -7529,9 +7529,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.22008,
-            "atr": 0.005150735226768195,
-            "atrPct": 2.34,
+            "price": 0.2232,
+            "atr": 0.005044968424517344,
+            "atrPct": 2.26,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -7580,9 +7580,9 @@
               ]
             },
             "ema": {
-              "e20": 0.21377716427159235,
-              "e50": 0.2143894778684936,
-              "e200": 0.25845673207890585,
+              "e20": 0.2147693617786068,
+              "e50": 0.21477644915728294,
+              "e200": 0.25806463725154316,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -7627,38 +7627,38 @@
             "fvgs": [
               {
                 "dir": "bearish",
+                "top": 0.25397,
+                "bottom": 0.253,
+                "idx": 209,
+                "time": 1796400000000
+              },
+              {
+                "dir": "bearish",
                 "top": 0.24428,
                 "bottom": 0.22803,
-                "idx": 212,
+                "idx": 211,
                 "time": 1796428800000
               },
               {
                 "dir": "bullish",
                 "top": 0.20462,
                 "bottom": 0.20007,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 0.20759,
                 "bottom": 0.20739,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 0.21359,
                 "bottom": 0.20936,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
-              },
-              {
-                "dir": "bearish",
-                "top": 0.22207,
-                "bottom": 0.22204,
-                "idx": 300,
-                "time": 1797696000000
               }
             ],
             "liquidity": {
@@ -7699,37 +7699,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 274,
+                "idx": 273,
                 "price": 0.19755,
                 "type": "low",
                 "time": 1797321600000
               },
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 0.20745,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 281,
+                "idx": 280,
                 "price": 0.19453,
                 "type": "low",
                 "time": 1797422400000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 0.21675,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.20272,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 0.22608,
                 "type": "high",
                 "time": 1797667200000
@@ -7740,9 +7740,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.22008,
+            "price": 0.2232,
             "atr": 0.017350316352286472,
-            "atrPct": 7.88,
+            "atrPct": 7.77,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -7791,9 +7791,9 @@
               ]
             },
             "ema": {
-              "e20": 0.23088575804579595,
-              "e50": 0.2816007450857371,
-              "e200": 0.33736207495310244,
+              "e20": 0.2311829009029388,
+              "e50": 0.2817230980269136,
+              "e200": 0.33739311972922187,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -7953,40 +7953,34 @@
     },
     {
       "symbol": "AVAX",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 3569061.634236,
-        "oiValue": 10194866.277987998,
+        "turnover24h": 3406633.5279030018,
+        "oiValue": 10229730.942452,
         "tier": "low"
       },
       "derivs": {
-        "fundingHourlyPct": -0.00029,
-        "fundingAnnualPct": -2.53,
-        "openInterestUsd": 10194866.277987998,
-        "markPrice": 6.0851,
-        "change24hPct": 0.89
+        "fundingHourlyPct": 0.00058,
+        "fundingAnnualPct": 5.12,
+        "openInterestUsd": 10229730.942452,
+        "markPrice": 6.1313,
+        "change24hPct": 0.97
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 6.0836,
-            "atr": 0.04226483015268579,
-            "atrPct": 0.69,
+            "price": 6.1313,
+            "atr": 0.03981271660622673,
+            "atrPct": 0.65,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 6.1861,
-                "brokenAt": 1797667200000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 6.112,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 5.8676,
-                  "brokenAt": 1797584400000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bearish",
@@ -8016,28 +8010,34 @@
                   "dir": "bullish",
                   "price": 6.1861,
                   "brokenAt": 1797667200000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 6.112,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 6.11250589939942,
-              "e50": 6.030134433307437,
-              "e200": 5.833925459479076,
+              "e20": 6.117703461454115,
+              "e50": 6.044621155613819,
+              "e200": 5.846042456607069,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 6.019,
-                "bottom": 5.9859,
-                "time": 1797624000000
-              },
-              {
-                "dir": "bullish",
                 "top": 6.1406,
                 "bottom": 6.1217,
                 "time": 1797649200000
+              },
+              {
+                "dir": "bullish",
+                "top": 6.1348,
+                "bottom": 6.0499,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -8069,36 +8069,36 @@
                 "dir": "bullish",
                 "top": 5.913,
                 "bottom": 5.8653,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 6.026,
                 "bottom": 6.019,
-                "idx": 280,
+                "idx": 276,
                 "time": 1797631200000
               },
               {
                 "dir": "bearish",
                 "top": 6.1665,
                 "bottom": 6.162,
-                "idx": 294,
+                "idx": 290,
                 "time": 1797681600000
               },
               {
                 "dir": "bearish",
                 "top": 6.1589,
                 "bottom": 6.1587,
-                "idx": 295,
+                "idx": 291,
                 "time": 1797685200000
               },
               {
-                "dir": "bearish",
-                "top": 6.118,
-                "bottom": 6.0836,
+                "dir": "bullish",
+                "top": 6.1234,
+                "bottom": 6.1184,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -8149,40 +8149,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 276,
-                "price": 6.0421,
-                "type": "high",
-                "time": 1797616800000
-              },
-              {
-                "idx": 278,
+                "idx": 274,
                 "price": 5.9859,
                 "type": "low",
                 "time": 1797624000000
               },
               {
-                "idx": 279,
+                "idx": 275,
                 "price": 6.1024,
                 "type": "high",
                 "time": 1797627600000
               },
               {
-                "idx": 284,
+                "idx": 280,
                 "price": 6.1861,
                 "type": "high",
                 "time": 1797645600000
               },
               {
-                "idx": 287,
+                "idx": 283,
                 "price": 6.112,
                 "type": "low",
                 "time": 1797656400000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 6.2133,
                 "type": "high",
                 "time": 1797667200000
+              },
+              {
+                "idx": 295,
+                "price": 6.0499,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -8190,9 +8190,9 @@
         },
         "4h": {
           "smc": {
-            "price": 6.0836,
-            "atr": 0.10660120757999013,
-            "atrPct": 1.75,
+            "price": 6.1313,
+            "atr": 0.10329397846559596,
+            "atrPct": 1.68,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -8241,9 +8241,9 @@
               ]
             },
             "ema": {
-              "e20": 5.965057324444267,
-              "e50": 5.851171552134776,
-              "e200": 6.39628595254036,
+              "e20": 5.982966604202422,
+              "e50": 5.8630653367505055,
+              "e200": 6.394106453032811,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -8290,35 +8290,35 @@
                 "dir": "bullish",
                 "top": 5.6715,
                 "bottom": 5.588,
-                "idx": 284,
+                "idx": 283,
                 "time": 1797465600000
               },
               {
                 "dir": "bullish",
                 "top": 5.7944,
                 "bottom": 5.6844,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 5.9571,
                 "bottom": 5.9313,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 6.0525,
                 "bottom": 6.0421,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               },
               {
                 "dir": "bearish",
                 "top": 6.1589,
                 "bottom": 6.1348,
-                "idx": 300,
+                "idx": 299,
                 "time": 1797696000000
               }
             ],
@@ -8370,37 +8370,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 276,
+                "idx": 275,
                 "price": 5.645,
                 "type": "high",
                 "time": 1797350400000
               },
               {
-                "idx": 280,
+                "idx": 279,
                 "price": 5.6565,
                 "type": "high",
                 "time": 1797408000000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 5.4427,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 6.0767,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 5.8209,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 6.2133,
                 "type": "high",
                 "time": 1797667200000
@@ -8411,9 +8411,9 @@
         },
         "1D": {
           "smc": {
-            "price": 6.0836,
+            "price": 6.1313,
             "atr": 0.35907826184872843,
-            "atrPct": 5.9,
+            "atrPct": 5.86,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -8462,9 +8462,9 @@
               ]
             },
             "ema": {
-              "e20": 5.975539871952118,
-              "e50": 6.751364374110683,
-              "e200": 7.932191800619535,
+              "e20": 5.980082729094975,
+              "e50": 6.753234962345976,
+              "e200": 7.932666427485206,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -8631,23 +8631,23 @@
       "symbol": "ADA",
       "bias": "bullish",
       "liquidity": {
-        "turnover24h": 5241097.62581,
-        "oiValue": 18138426.320499998,
+        "turnover24h": 5224096.0759,
+        "oiValue": 18262130.52534,
         "tier": "low"
       },
       "derivs": {
-        "fundingHourlyPct": -0.00042,
-        "fundingAnnualPct": -3.71,
-        "openInterestUsd": 18138426.320499998,
-        "markPrice": 0.13285,
-        "change24hPct": 1.92
+        "fundingHourlyPct": -0.0002,
+        "fundingAnnualPct": -1.76,
+        "openInterestUsd": 18262130.52534,
+        "markPrice": 0.13359,
+        "change24hPct": 1.84
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.13288,
-            "atr": 0.0012082836690141899,
-            "atrPct": 0.91,
+            "price": 0.13362,
+            "atr": 0.0011091814203296568,
+            "atrPct": 0.83,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -8696,24 +8696,24 @@
               ]
             },
             "ema": {
-              "e20": 0.1333819441741183,
-              "e50": 0.13095808031033065,
-              "e200": 0.1271238669381288,
+              "e20": 0.1334290902504665,
+              "e50": 0.1313362987874273,
+              "e200": 0.1273778397341738,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.12593,
-                "bottom": 0.12515,
-                "time": 1797598800000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.13022,
                 "bottom": 0.12956,
                 "time": 1797620400000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.13372,
+                "bottom": 0.13164,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -8743,38 +8743,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
+                "top": 0.12372,
+                "bottom": 0.12304,
+                "idx": 236,
+                "time": 1797487200000
+              },
+              {
+                "dir": "bullish",
                 "top": 0.12412,
                 "bottom": 0.12382,
-                "idx": 241,
+                "idx": 237,
                 "time": 1797490800000
               },
               {
                 "dir": "bullish",
                 "top": 0.12652,
                 "bottom": 0.12593,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 0.13255,
                 "bottom": 0.13111,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
                 "dir": "bearish",
                 "top": 0.13512,
                 "bottom": 0.135,
-                "idx": 295,
+                "idx": 291,
                 "time": 1797685200000
-              },
-              {
-                "dir": "bearish",
-                "top": 0.13351,
-                "bottom": 0.13288,
-                "idx": 300,
-                "time": 1797703200000
               }
             ],
             "liquidity": {
@@ -8825,40 +8825,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 269,
-                "price": 0.12719,
-                "type": "high",
-                "time": 1797591600000
-              },
-              {
-                "idx": 272,
+                "idx": 268,
                 "price": 0.12493,
                 "type": "low",
                 "time": 1797602400000
               },
               {
-                "idx": 274,
+                "idx": 270,
                 "price": 0.13064,
                 "type": "high",
                 "time": 1797609600000
               },
               {
-                "idx": 279,
+                "idx": 275,
                 "price": 0.13225,
                 "type": "high",
                 "time": 1797627600000
               },
               {
-                "idx": 279,
+                "idx": 275,
                 "price": 0.12945,
                 "type": "low",
                 "time": 1797627600000
               },
               {
-                "idx": 291,
+                "idx": 287,
                 "price": 0.13615,
                 "type": "high",
                 "time": 1797670800000
+              },
+              {
+                "idx": 295,
+                "price": 0.13164,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -8866,9 +8866,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.13288,
-            "atr": 0.002708586420299122,
-            "atrPct": 2.04,
+            "price": 0.13362,
+            "atr": 0.002633687390224176,
+            "atrPct": 1.97,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -8917,9 +8917,9 @@
               ]
             },
             "ema": {
-              "e20": 0.12933893879278346,
-              "e50": 0.1271563174428238,
-              "e200": 0.140136118213231,
+              "e20": 0.129769924213879,
+              "e50": 0.1274199731972942,
+              "e200": 0.140053577213998,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -8966,35 +8966,35 @@
                 "dir": "bullish",
                 "top": 0.12159,
                 "bottom": 0.12057,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 0.12469,
                 "bottom": 0.12207,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 0.12838,
                 "bottom": 0.12722,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 0.13107,
                 "bottom": 0.13064,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               },
               {
                 "dir": "bearish",
                 "top": 0.13501,
                 "bottom": 0.13427,
-                "idx": 300,
+                "idx": 299,
                 "time": 1797696000000
               }
             ],
@@ -9046,37 +9046,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
+                "idx": 278,
                 "price": 0.12249,
                 "type": "high",
                 "time": 1797393600000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 0.11673,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 0.13142,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 0.12635,
                 "type": "low",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.12493,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 0.13615,
                 "type": "high",
                 "time": 1797667200000
@@ -9087,9 +9087,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.13288,
+            "price": 0.13362,
             "atr": 0.008373905185161106,
-            "atrPct": 6.3,
+            "atrPct": 6.27,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -9138,9 +9138,9 @@
               ]
             },
             "ema": {
-              "e20": 0.13094535941323304,
-              "e50": 0.15024846334440067,
-              "e200": 0.19247305242106358,
+              "e20": 0.13101583560370925,
+              "e50": 0.1502774829522438,
+              "e200": 0.19248041560514317,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -9295,40 +9295,34 @@
     },
     {
       "symbol": "BNB",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 6647843.181469996,
-        "oiValue": 19031115.428079996,
+        "turnover24h": 5213669.655199999,
+        "oiValue": 19085224.860900003,
         "tier": "low"
       },
       "derivs": {
-        "fundingHourlyPct": 0.00125,
-        "fundingAnnualPct": 10.95,
-        "openInterestUsd": 19031115.428079996,
-        "markPrice": 450.52,
-        "change24hPct": 1.36
+        "fundingHourlyPct": 0.00093,
+        "fundingAnnualPct": 8.19,
+        "openInterestUsd": 19085224.860900003,
+        "markPrice": 453.85,
+        "change24hPct": 1.96
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 450.51,
-            "atr": 3.164198727712929,
-            "atrPct": 0.7,
+            "price": 453.83,
+            "atr": 2.9720138149993525,
+            "atrPct": 0.65,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 454.6,
-                "brokenAt": 1797667200000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 453.66,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 430.98,
-                  "brokenAt": 1797573600000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bearish",
@@ -9358,28 +9352,34 @@
                   "dir": "bullish",
                   "price": 454.6,
                   "brokenAt": 1797667200000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 453.66,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 451.7834114685641,
-              "e50": 446.09950934747354,
-              "e200": 442.5843074094149,
+              "e20": 452.3135328450215,
+              "e50": 447.1747360616497,
+              "e200": 442.9875947889725,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 444.34,
-                "bottom": 441.86,
-                "time": 1797624000000
-              },
-              {
-                "dir": "bullish",
                 "top": 455.58,
                 "bottom": 453.66,
                 "time": 1797681600000
+              },
+              {
+                "dir": "bullish",
+                "top": 456.07,
+                "bottom": 448.87,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -9411,36 +9411,36 @@
                 "dir": "bullish",
                 "top": 423.48,
                 "bottom": 420.75,
-                "idx": 229,
+                "idx": 225,
                 "time": 1797447600000
               },
               {
                 "dir": "bullish",
                 "top": 425.65,
                 "bottom": 424.94,
-                "idx": 230,
+                "idx": 226,
                 "time": 1797451200000
               },
               {
                 "dir": "bullish",
                 "top": 435.51,
                 "bottom": 433.13,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 446.59,
                 "bottom": 443.82,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
-                "dir": "bearish",
-                "top": 454.77,
-                "bottom": 450.95,
+                "dir": "bullish",
+                "top": 453.26,
+                "bottom": 453.17,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -9491,40 +9491,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
-                "price": 447.91,
-                "type": "high",
-                "time": 1797627600000
-              },
-              {
-                "idx": 279,
+                "idx": 275,
                 "price": 441.73,
                 "type": "low",
                 "time": 1797627600000
               },
               {
-                "idx": 283,
+                "idx": 279,
                 "price": 454.6,
                 "type": "high",
                 "time": 1797642000000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 457.49,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 453.66,
                 "type": "low",
                 "time": 1797681600000
               },
               {
-                "idx": 297,
+                "idx": 293,
                 "price": 457.4,
                 "type": "high",
                 "time": 1797692400000
+              },
+              {
+                "idx": 295,
+                "price": 448.87,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -9532,9 +9532,9 @@
         },
         "4h": {
           "smc": {
-            "price": 450.51,
-            "atr": 7.60759051468233,
-            "atrPct": 1.69,
+            "price": 453.83,
+            "atr": 7.367048334982696,
+            "atrPct": 1.62,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -9583,9 +9583,9 @@
               ]
             },
             "ema": {
-              "e20": 443.7062019798853,
-              "e50": 444.610689184445,
-              "e200": 510.0221431142337,
+              "e20": 444.8289219727311,
+              "e50": 445.04156399717345,
+              "e200": 509.436071423739,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -9632,35 +9632,35 @@
                 "dir": "bearish",
                 "top": 480.4,
                 "bottom": 434.34,
-                "idx": 212,
+                "idx": 211,
                 "time": 1796428800000
               },
               {
                 "dir": "bullish",
                 "top": 428.8,
                 "bottom": 427.16,
-                "idx": 284,
+                "idx": 283,
                 "time": 1797465600000
               },
               {
                 "dir": "bullish",
                 "top": 438.3,
                 "bottom": 434.49,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 441.73,
                 "bottom": 441.62,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 450.91,
                 "bottom": 447.91,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               }
             ],
@@ -9712,37 +9712,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 274,
+                "idx": 273,
                 "price": 417.53,
                 "type": "low",
                 "time": 1797321600000
               },
               {
-                "idx": 276,
+                "idx": 275,
                 "price": 439.9,
                 "type": "high",
                 "time": 1797350400000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 415.82,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 447.65,
                 "type": "high",
                 "time": 1797537600000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 428.09,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 457.49,
                 "type": "high",
                 "time": 1797667200000
@@ -9753,9 +9753,9 @@
         },
         "1D": {
           "smc": {
-            "price": 450.51,
+            "price": 453.83,
             "atr": 24.908065236990485,
-            "atrPct": 5.53,
+            "atrPct": 5.49,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -9804,9 +9804,9 @@
               ]
             },
             "ema": {
-              "e20": 468.53164043993564,
-              "e50": 540.1842510712597,
-              "e200": 622.8506539000294,
+              "e20": 468.8478309161261,
+              "e50": 540.3144471496911,
+              "e200": 622.8836887259001,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -9973,44 +9973,32 @@
       "symbol": "FARTCOIN",
       "bias": "bullish",
       "liquidity": {
-        "turnover24h": 4520789.2210099995,
-        "oiValue": 7757887.20413,
+        "turnover24h": 2222082.4078639997,
+        "oiValue": 7864724.093346001,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 7757887.20413,
-        "markPrice": 0.06829,
-        "change24hPct": -2.93
+        "openInterestUsd": 7864724.093346001,
+        "markPrice": 0.06883,
+        "change24hPct": 1.07
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.06826,
-            "atr": 0.0009639063017432756,
-            "atrPct": 1.41,
+            "price": 0.06881,
+            "atr": 0.0009138827764178147,
+            "atrPct": 1.33,
             "structure": {
               "trend": "down",
               "lastBreak": {
                 "kind": "CHoCH",
                 "dir": "bearish",
-                "price": 0.06775,
-                "brokenAt": 1797674400000
+                "price": 0.06756,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bullish",
-                  "price": 0.06992,
-                  "brokenAt": 1797544800000
-                },
-                {
-                  "kind": "CHoCH",
-                  "dir": "bearish",
-                  "price": 0.06731,
-                  "brokenAt": 1797570000000
-                },
                 {
                   "kind": "CHoCH",
                   "dir": "bullish",
@@ -10034,34 +10022,40 @@
                   "dir": "bearish",
                   "price": 0.06775,
                   "brokenAt": 1797674400000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bullish",
+                  "price": 0.06832,
+                  "brokenAt": 1797699600000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 0.06756,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 0.0682365187483906,
-              "e50": 0.06760319513509262,
-              "e200": 0.06305187500545513,
+              "e20": 0.06827631768557862,
+              "e50": 0.0677094488645626,
+              "e200": 0.06323803178341117,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.0682,
-                "bottom": 0.06756,
-                "time": 1797674400000
+                "top": 0.06859,
+                "bottom": 0.06692,
+                "time": 1797699600000
               },
               {
                 "dir": "bullish",
-                "top": 0.0682,
-                "bottom": 0.06777,
-                "time": 1797685200000
-              },
-              {
-                "dir": "bearish",
-                "top": 0.0695,
-                "bottom": 0.06883,
-                "time": 1797645600000
+                "top": 0.06824,
+                "bottom": 0.0675,
+                "time": 1797706800000
               },
               {
                 "dir": "bearish",
@@ -10080,43 +10074,49 @@
                 "top": 0.06816,
                 "bottom": 0.06765,
                 "time": 1797678000000
+              },
+              {
+                "dir": "bearish",
+                "top": 0.06841,
+                "bottom": 0.06786,
+                "time": 1797696000000
               }
             ],
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 0.05577,
-                "bottom": 0.05542,
-                "idx": 203,
-                "time": 1797354000000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.05767,
                 "bottom": 0.05715,
-                "idx": 205,
+                "idx": 201,
                 "time": 1797361200000
               },
               {
                 "dir": "bullish",
                 "top": 0.06111,
                 "bottom": 0.06082,
-                "idx": 229,
+                "idx": 225,
                 "time": 1797447600000
               },
               {
                 "dir": "bullish",
                 "top": 0.06201,
                 "bottom": 0.06171,
-                "idx": 230,
+                "idx": 226,
                 "time": 1797451200000
               },
               {
                 "dir": "bullish",
                 "top": 0.06548,
                 "bottom": 0.06456,
-                "idx": 248,
+                "idx": 244,
                 "time": 1797516000000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.06871,
+                "bottom": 0.06799,
+                "idx": 300,
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -10144,11 +10144,6 @@
               ],
               "equalLows": [
                 {
-                  "price": 0.055165,
-                  "count": 2,
-                  "time": 1797019200000
-                },
-                {
                   "price": 0.05734499999999999,
                   "count": 4,
                   "time": 1797130800000
@@ -10159,6 +10154,11 @@
                   "time": 1797238800000
                 },
                 {
+                  "price": 0.06728,
+                  "count": 2,
+                  "time": 1797548400000
+                },
+                {
                   "price": 0.06756,
                   "count": 2,
                   "time": 1797674400000
@@ -10167,40 +10167,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 287,
-                "price": 0.06947,
-                "type": "high",
-                "time": 1797656400000
-              },
-              {
-                "idx": 289,
-                "price": 0.06775,
-                "type": "low",
-                "time": 1797663600000
-              },
-              {
-                "idx": 290,
-                "price": 0.06995,
-                "type": "high",
-                "time": 1797667200000
-              },
-              {
-                "idx": 292,
+                "idx": 288,
                 "price": 0.06756,
                 "type": "low",
                 "time": 1797674400000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 0.06832,
                 "type": "high",
                 "time": 1797681600000
               },
               {
-                "idx": 296,
+                "idx": 292,
                 "price": 0.06756,
                 "type": "low",
                 "time": 1797688800000
+              },
+              {
+                "idx": 295,
+                "price": 0.06859,
+                "type": "high",
+                "time": 1797699600000
+              },
+              {
+                "idx": 295,
+                "price": 0.06692,
+                "type": "low",
+                "time": 1797699600000
+              },
+              {
+                "idx": 298,
+                "price": 0.06725,
+                "type": "low",
+                "time": 1797710400000
               }
             ]
           },
@@ -10208,9 +10208,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.06826,
-            "atr": 0.0025983529503126102,
-            "atrPct": 3.81,
+            "price": 0.06881,
+            "atr": 0.0025456134537558545,
+            "atrPct": 3.7,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -10259,9 +10259,9 @@
               ]
             },
             "ema": {
-              "e20": 0.06632295928996522,
-              "e50": 0.0635023956340633,
-              "e200": 0.0750160481006527,
+              "e20": 0.06652449151178275,
+              "e50": 0.0636950918762997,
+              "e200": 0.07493570857437472,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -10308,35 +10308,35 @@
                 "dir": "bearish",
                 "top": 0.09733,
                 "bottom": 0.09408,
-                "idx": 91,
+                "idx": 90,
                 "time": 1794686400000
               },
               {
                 "dir": "bearish",
                 "top": 0.0769,
                 "bottom": 0.07631,
-                "idx": 210,
+                "idx": 209,
                 "time": 1796400000000
               },
               {
                 "dir": "bearish",
                 "top": 0.07481,
                 "bottom": 0.07167,
-                "idx": 211,
+                "idx": 210,
                 "time": 1796414400000
               },
               {
                 "dir": "bullish",
                 "top": 0.05737,
                 "bottom": 0.05707,
-                "idx": 277,
+                "idx": 276,
                 "time": 1797364800000
               },
               {
                 "dir": "bullish",
                 "top": 0.06195,
                 "bottom": 0.06062,
-                "idx": 283,
+                "idx": 282,
                 "time": 1797451200000
               }
             ],
@@ -10388,37 +10388,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 287,
+                "idx": 286,
                 "price": 0.0625,
                 "type": "low",
                 "time": 1797508800000
               },
               {
-                "idx": 289,
+                "idx": 288,
                 "price": 0.07053,
                 "type": "high",
                 "time": 1797537600000
               },
               {
-                "idx": 291,
+                "idx": 290,
                 "price": 0.06631,
                 "type": "low",
                 "time": 1797566400000
               },
               {
-                "idx": 294,
+                "idx": 293,
                 "price": 0.07087,
                 "type": "high",
                 "time": 1797609600000
               },
               {
-                "idx": 295,
+                "idx": 294,
                 "price": 0.06665,
                 "type": "low",
                 "time": 1797624000000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 0.06995,
                 "type": "high",
                 "time": 1797667200000
@@ -10429,9 +10429,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.06826,
+            "price": 0.06881,
             "atr": 0.006823056580416716,
-            "atrPct": 10,
+            "atrPct": 9.92,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -10480,9 +10480,9 @@
               ]
             },
             "ema": {
-              "e20": 0.06663429544369626,
-              "e50": 0.08498544983633281,
-              "e200": 0.13045875487678069,
+              "e20": 0.06668667639607721,
+              "e50": 0.08500701846378379,
+              "e200": 0.13046422751359663,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -10632,40 +10632,34 @@
     },
     {
       "symbol": "WIF",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 926262.0795800004,
-        "oiValue": 1598453.843934,
+        "turnover24h": 876636.5573800001,
+        "oiValue": 1594549.19894,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 1598453.843934,
-        "markPrice": 0.119013,
-        "change24hPct": 3.61
+        "openInterestUsd": 1594549.19894,
+        "markPrice": 0.11959,
+        "change24hPct": 3.5
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 0.11901,
-            "atr": 0.0013279002648481206,
-            "atrPct": 1.12,
+            "price": 0.11959,
+            "atr": 0.001229585203564759,
+            "atrPct": 1.03,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 0.11672,
-                "brokenAt": 1797663600000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 0.11985,
+                "brokenAt": 1797710400000
               },
               "events": [
-                {
-                  "kind": "CHoCH",
-                  "dir": "bullish",
-                  "price": 0.10481,
-                  "brokenAt": 1797501600000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bullish",
@@ -10695,28 +10689,34 @@
                   "dir": "bullish",
                   "price": 0.11672,
                   "brokenAt": 1797663600000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 0.11985,
+                  "brokenAt": 1797710400000
                 }
               ]
             },
             "ema": {
-              "e20": 0.11920787856985983,
-              "e50": 0.11625337697769834,
-              "e200": 0.11335462271945333,
+              "e20": 0.11919169760619452,
+              "e50": 0.11667724959382252,
+              "e200": 0.11362431504800785,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 0.1213,
-                "bottom": 0.11943,
-                "time": 1797652800000
-              },
-              {
-                "dir": "bullish",
                 "top": 0.12216,
                 "bottom": 0.12081,
                 "time": 1797678000000
+              },
+              {
+                "dir": "bullish",
+                "top": 0.11904,
+                "bottom": 0.11803,
+                "time": 1797703200000
               },
               {
                 "dir": "bearish",
@@ -10748,36 +10748,36 @@
                 "dir": "bullish",
                 "top": 0.10869,
                 "bottom": 0.10824,
-                "idx": 244,
+                "idx": 240,
                 "time": 1797501600000
               },
               {
                 "dir": "bullish",
                 "top": 0.11164,
                 "bottom": 0.11156,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 0.11679,
                 "bottom": 0.11505,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
               },
               {
                 "dir": "bullish",
                 "top": 0.11983,
                 "bottom": 0.11726,
-                "idx": 284,
+                "idx": 280,
                 "time": 1797645600000
               },
               {
-                "dir": "bearish",
-                "top": 0.11942,
-                "bottom": 0.11903,
+                "dir": "bullish",
+                "top": 0.11957,
+                "bottom": 0.1189,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -10828,40 +10828,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 279,
-                "price": 0.11672,
-                "type": "high",
-                "time": 1797627600000
-              },
-              {
-                "idx": 279,
+                "idx": 275,
                 "price": 0.11381,
                 "type": "low",
                 "time": 1797627600000
               },
               {
-                "idx": 286,
+                "idx": 282,
                 "price": 0.11943,
                 "type": "low",
                 "time": 1797652800000
               },
               {
-                "idx": 289,
+                "idx": 285,
                 "price": 0.12221,
                 "type": "high",
                 "time": 1797663600000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 0.12216,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 0.11985,
                 "type": "low",
                 "time": 1797681600000
+              },
+              {
+                "idx": 298,
+                "price": 0.11791,
+                "type": "low",
+                "time": 1797710400000
               }
             ]
           },
@@ -10869,9 +10869,9 @@
         },
         "4h": {
           "smc": {
-            "price": 0.11901,
-            "atr": 0.003404978994823989,
-            "atrPct": 2.86,
+            "price": 0.11959,
+            "atr": 0.0033299294746087856,
+            "atrPct": 2.78,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -10920,9 +10920,9 @@
               ]
             },
             "ema": {
-              "e20": 0.1144412791868047,
-              "e50": 0.11324657107654176,
-              "e200": 0.1263333170970803,
+              "e20": 0.11490836824384394,
+              "e50": 0.1134851651505984,
+              "e200": 0.12622320771773035,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -10969,35 +10969,35 @@
                 "dir": "bullish",
                 "top": 0.10502,
                 "bottom": 0.10481,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 0.10664,
                 "bottom": 0.10554,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 0.1096,
                 "bottom": 0.10731,
-                "idx": 287,
+                "idx": 286,
                 "time": 1797508800000
               },
               {
                 "dir": "bullish",
                 "top": 0.11943,
                 "bottom": 0.11672,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
               },
               {
                 "dir": "bearish",
                 "top": 0.12065,
                 "bottom": 0.12038,
-                "idx": 300,
+                "idx": 299,
                 "time": 1797696000000
               }
             ],
@@ -11039,37 +11039,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 275,
+                "idx": 274,
                 "price": 0.10648,
                 "type": "high",
                 "time": 1797336000000
               },
               {
-                "idx": 276,
+                "idx": 275,
                 "price": 0.095867,
                 "type": "low",
                 "time": 1797350400000
               },
               {
-                "idx": 281,
+                "idx": 280,
                 "price": 0.10621,
                 "type": "high",
                 "time": 1797422400000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 0.1185,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 0.11043,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 297,
+                "idx": 296,
                 "price": 0.12221,
                 "type": "high",
                 "time": 1797652800000
@@ -11080,9 +11080,9 @@
         },
         "1D": {
           "smc": {
-            "price": 0.11901,
+            "price": 0.11959,
             "atr": 0.0101236627009065,
-            "atrPct": 8.51,
+            "atrPct": 8.47,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -11131,9 +11131,9 @@
               ]
             },
             "ema": {
-              "e20": 0.11809879276300346,
-              "e50": 0.13602788460928372,
-              "e200": 0.16811220038905242,
+              "e20": 0.11815403085824155,
+              "e50": 0.13605062970732293,
+              "e200": 0.16811797153333102,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -11298,40 +11298,34 @@
     },
     {
       "symbol": "UNI",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 9725669.636490004,
-        "oiValue": 15554183.773319999,
+        "turnover24h": 8698774.255259998,
+        "oiValue": 15635945.210159998,
         "tier": "low"
       },
       "derivs": {
-        "fundingHourlyPct": -0.00117,
-        "fundingAnnualPct": -10.23,
-        "openInterestUsd": 15554183.773319999,
-        "markPrice": 4.4487,
-        "change24hPct": 7.12
+        "fundingHourlyPct": -0.00048,
+        "fundingAnnualPct": -4.21,
+        "openInterestUsd": 15635945.210159998,
+        "markPrice": 4.5148,
+        "change24hPct": 2.79
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 4.4481,
-            "atr": 0.0555962524212471,
-            "atrPct": 1.25,
+            "price": 4.5159,
+            "atr": 0.051651407736902834,
+            "atrPct": 1.14,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 4.5027,
-                "brokenAt": 1797696000000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 4.4213,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "BOS",
-                  "dir": "bearish",
-                  "price": 3.968,
-                  "brokenAt": 1797598800000
-                },
                 {
                   "kind": "CHoCH",
                   "dir": "bullish",
@@ -11361,28 +11355,34 @@
                   "dir": "bullish",
                   "price": 4.5027,
                   "brokenAt": 1797696000000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 4.4213,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 4.411827342459848,
-              "e50": 4.267025035400536,
-              "e200": 4.023660028147784,
+              "e20": 4.439233984034886,
+              "e50": 4.300557168138126,
+              "e200": 4.040922879478614,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 3.9964,
-                "bottom": 3.9554,
-                "time": 1797598800000
-              },
-              {
-                "dir": "bullish",
                 "top": 4.5027,
                 "bottom": 4.4428,
                 "time": 1797678000000
+              },
+              {
+                "dir": "bullish",
+                "top": 4.5051,
+                "bottom": 4.4098,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -11412,38 +11412,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 4.05,
-                "bottom": 3.9964,
-                "idx": 273,
-                "time": 1797606000000
-              },
-              {
-                "dir": "bullish",
                 "top": 4.2183,
                 "bottom": 4.1656,
-                "idx": 278,
+                "idx": 274,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 4.2563,
                 "bottom": 4.2374,
-                "idx": 279,
+                "idx": 275,
                 "time": 1797627600000
               },
               {
                 "dir": "bullish",
                 "top": 4.356,
                 "bottom": 4.281,
-                "idx": 280,
+                "idx": 276,
                 "time": 1797631200000
               },
               {
-                "dir": "bearish",
-                "top": 4.4774,
-                "bottom": 4.449,
+                "dir": "bullish",
+                "top": 4.4545,
+                "bottom": 4.4538,
+                "idx": 298,
+                "time": 1797710400000
+              },
+              {
+                "dir": "bullish",
+                "top": 4.5006,
+                "bottom": 4.499,
                 "idx": 300,
-                "time": 1797703200000
+                "time": 1797717600000
               }
             ],
             "liquidity": {
@@ -11494,40 +11494,40 @@
             },
             "swingsRecent": [
               {
-                "idx": 280,
-                "price": 4.4471,
-                "type": "high",
-                "time": 1797631200000
-              },
-              {
-                "idx": 286,
+                "idx": 282,
                 "price": 4.4762,
                 "type": "high",
                 "time": 1797652800000
               },
               {
-                "idx": 289,
+                "idx": 285,
                 "price": 4.4969,
                 "type": "high",
                 "time": 1797663600000
               },
               {
-                "idx": 293,
+                "idx": 289,
                 "price": 4.5027,
                 "type": "high",
                 "time": 1797678000000
               },
               {
-                "idx": 294,
+                "idx": 290,
                 "price": 4.4213,
                 "type": "low",
                 "time": 1797681600000
               },
               {
-                "idx": 298,
+                "idx": 294,
                 "price": 4.5113,
                 "type": "high",
                 "time": 1797696000000
+              },
+              {
+                "idx": 295,
+                "price": 4.4098,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -11535,9 +11535,9 @@
         },
         "4h": {
           "smc": {
-            "price": 4.4481,
-            "atr": 0.11160357822269107,
-            "atrPct": 2.51,
+            "price": 4.5159,
+            "atr": 0.10903189405801601,
+            "atrPct": 2.41,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -11586,9 +11586,9 @@
               ]
             },
             "ema": {
-              "e20": 4.192190605488973,
-              "e50": 4.055272020612002,
-              "e200": 4.6180967299571725,
+              "e20": 4.224502157800691,
+              "e50": 4.073984118313433,
+              "e200": 4.616705013945466,
               "stack": "mixed",
               "priceVsE200": "below"
             },
@@ -11635,35 +11635,35 @@
                 "dir": "bullish",
                 "top": 3.9297,
                 "bottom": 3.8531,
-                "idx": 285,
+                "idx": 284,
                 "time": 1797480000000
               },
               {
                 "dir": "bullish",
                 "top": 3.9526,
                 "bottom": 3.9465,
-                "idx": 286,
+                "idx": 285,
                 "time": 1797494400000
               },
               {
                 "dir": "bullish",
                 "top": 4.104,
                 "bottom": 4.028,
-                "idx": 294,
+                "idx": 293,
                 "time": 1797609600000
               },
               {
                 "dir": "bullish",
                 "top": 4.2183,
                 "bottom": 4.1431,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 4.3507,
                 "bottom": 4.2374,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               }
             ],
@@ -11715,37 +11715,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 271,
+                "idx": 270,
                 "price": 3.7217,
                 "type": "low",
                 "time": 1797278400000
               },
               {
-                "idx": 274,
+                "idx": 273,
                 "price": 3.7136,
                 "type": "low",
                 "time": 1797321600000
               },
               {
-                "idx": 276,
+                "idx": 275,
                 "price": 3.9678,
                 "type": "high",
                 "time": 1797350400000
               },
               {
-                "idx": 282,
+                "idx": 281,
                 "price": 3.6735,
                 "type": "low",
                 "time": 1797436800000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 4.1729,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 291,
+                "idx": 290,
                 "price": 3.9544,
                 "type": "low",
                 "time": 1797566400000
@@ -11756,9 +11756,9 @@
         },
         "1D": {
           "smc": {
-            "price": 4.4481,
-            "atr": 0.3446485044449745,
-            "atrPct": 7.75,
+            "price": 4.5159,
+            "atr": 0.34599136158783167,
+            "atrPct": 7.66,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -11807,9 +11807,9 @@
               ]
             },
             "ema": {
-              "e20": 4.192390019134508,
-              "e50": 4.919917584212783,
-              "e200": 5.1463571120064655,
+              "e20": 4.198847161991651,
+              "e50": 4.922576407742194,
+              "e200": 5.147031738872137,
               "stack": "bearish",
               "priceVsE200": "below"
             },
@@ -11974,40 +11974,34 @@
     },
     {
       "symbol": "LTC",
-      "bias": "bullish",
+      "bias": "bearish",
       "liquidity": {
-        "turnover24h": 6400629.54921,
-        "oiValue": 14034154.29728,
+        "turnover24h": 7957011.056599997,
+        "oiValue": 14327183.584720006,
         "tier": "low"
       },
       "derivs": {
         "fundingHourlyPct": 0.00125,
         "fundingAnnualPct": 10.95,
-        "openInterestUsd": 14034154.29728,
-        "markPrice": 43.226,
-        "change24hPct": 4.52
+        "openInterestUsd": 14327183.584720006,
+        "markPrice": 43.837,
+        "change24hPct": 3.56
       },
       "timeframes": {
         "1h": {
           "smc": {
-            "price": 43.225,
-            "atr": 0.44210664152557505,
-            "atrPct": 1.02,
+            "price": 43.846,
+            "atr": 0.4540520784544998,
+            "atrPct": 1.04,
             "structure": {
-              "trend": "up",
+              "trend": "down",
               "lastBreak": {
-                "kind": "BOS",
-                "dir": "bullish",
-                "price": 42.801,
-                "brokenAt": 1797667200000
+                "kind": "CHoCH",
+                "dir": "bearish",
+                "price": 42.89,
+                "brokenAt": 1797699600000
               },
               "events": [
-                {
-                  "kind": "CHoCH",
-                  "dir": "bullish",
-                  "price": 40.352,
-                  "brokenAt": 1797508800000
-                },
                 {
                   "kind": "BOS",
                   "dir": "bullish",
@@ -12037,28 +12031,34 @@
                   "dir": "bullish",
                   "price": 42.801,
                   "brokenAt": 1797667200000
+                },
+                {
+                  "kind": "CHoCH",
+                  "dir": "bearish",
+                  "price": 42.89,
+                  "brokenAt": 1797699600000
                 }
               ]
             },
             "ema": {
-              "e20": 42.89639184080976,
-              "e50": 42.12474341285468,
-              "e200": 40.01802434625909,
+              "e20": 43.216144177827445,
+              "e50": 42.382357842090684,
+              "e200": 40.172076103683764,
               "stack": "bullish",
               "priceVsE200": "above"
             },
             "orderBlocks": [
               {
                 "dir": "bullish",
-                "top": 40.821,
-                "bottom": 40.283,
-                "time": 1797595200000
-              },
-              {
-                "dir": "bullish",
                 "top": 43.356,
                 "bottom": 42.89,
                 "time": 1797688800000
+              },
+              {
+                "dir": "bullish",
+                "top": 43.361,
+                "bottom": 42.738,
+                "time": 1797699600000
               },
               {
                 "dir": "bearish",
@@ -12088,38 +12088,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 37.606,
-                "bottom": 37.546,
-                "idx": 106,
-                "time": 1797004800000
-              },
-              {
-                "dir": "bullish",
                 "top": 40.396,
                 "bottom": 40.395,
-                "idx": 273,
+                "idx": 269,
                 "time": 1797606000000
               },
               {
                 "dir": "bullish",
                 "top": 40.962,
                 "bottom": 40.909,
-                "idx": 275,
+                "idx": 271,
                 "time": 1797613200000
               },
               {
                 "dir": "bullish",
                 "top": 41.622,
                 "bottom": 41.586,
-                "idx": 278,
+                "idx": 274,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 42.301,
                 "bottom": 42.257,
-                "idx": 283,
+                "idx": 279,
                 "time": 1797642000000
+              },
+              {
+                "dir": "bullish",
+                "top": 43.531,
+                "bottom": 43.32,
+                "idx": 298,
+                "time": 1797710400000
               }
             ],
             "liquidity": {
@@ -12171,39 +12171,39 @@
             "swingsRecent": [
               {
                 "idx": 267,
-                "price": 40.145,
-                "type": "low",
-                "time": 1797584400000
-              },
-              {
-                "idx": 271,
                 "price": 40.097,
                 "type": "low",
                 "time": 1797598800000
               },
               {
-                "idx": 272,
+                "idx": 268,
                 "price": 41.495,
                 "type": "high",
                 "time": 1797602400000
               },
               {
-                "idx": 282,
+                "idx": 278,
                 "price": 42.801,
                 "type": "high",
                 "time": 1797638400000
               },
               {
-                "idx": 290,
+                "idx": 286,
                 "price": 43.898,
                 "type": "high",
                 "time": 1797667200000
               },
               {
-                "idx": 296,
+                "idx": 292,
                 "price": 42.89,
                 "type": "low",
                 "time": 1797688800000
+              },
+              {
+                "idx": 295,
+                "price": 42.738,
+                "type": "low",
+                "time": 1797699600000
               }
             ]
           },
@@ -12211,9 +12211,9 @@
         },
         "4h": {
           "smc": {
-            "price": 43.225,
-            "atr": 0.9651478580317682,
-            "atrPct": 2.23,
+            "price": 43.846,
+            "atr": 0.9823975008082388,
+            "atrPct": 2.24,
             "structure": {
               "trend": "up",
               "lastBreak": {
@@ -12262,9 +12262,9 @@
               ]
             },
             "ema": {
-              "e20": 41.73573170472914,
-              "e50": 40.43785887248221,
-              "e200": 41.81312420047394,
+              "e20": 41.97574365121757,
+              "e50": 40.5885803728339,
+              "e200": 41.833080033503286,
               "stack": "mixed",
               "priceVsE200": "above"
             },
@@ -12309,38 +12309,38 @@
             "fvgs": [
               {
                 "dir": "bullish",
-                "top": 35.343,
-                "bottom": 35.029,
-                "idx": 239,
-                "time": 1796817600000
-              },
-              {
-                "dir": "bullish",
                 "top": 37.606,
                 "bottom": 37.06,
-                "idx": 252,
+                "idx": 251,
                 "time": 1797004800000
               },
               {
                 "dir": "bullish",
                 "top": 41.622,
                 "bottom": 41.495,
-                "idx": 295,
+                "idx": 294,
                 "time": 1797624000000
               },
               {
                 "dir": "bullish",
                 "top": 41.779,
                 "bottom": 41.658,
-                "idx": 296,
+                "idx": 295,
                 "time": 1797638400000
               },
               {
                 "dir": "bullish",
                 "top": 42.522,
                 "bottom": 42.442,
-                "idx": 297,
+                "idx": 296,
                 "time": 1797652800000
+              },
+              {
+                "dir": "bullish",
+                "top": 43.531,
+                "bottom": 43.415,
+                "idx": 300,
+                "time": 1797710400000
               }
             ],
             "liquidity": {
@@ -12376,37 +12376,37 @@
             },
             "swingsRecent": [
               {
-                "idx": 274,
+                "idx": 273,
                 "price": 38.396,
                 "type": "low",
                 "time": 1797321600000
               },
               {
-                "idx": 279,
+                "idx": 278,
                 "price": 42.911,
                 "type": "high",
                 "time": 1797393600000
               },
               {
-                "idx": 285,
+                "idx": 284,
                 "price": 39.665,
                 "type": "low",
                 "time": 1797480000000
               },
               {
-                "idx": 288,
+                "idx": 287,
                 "price": 41.998,
                 "type": "high",
                 "time": 1797523200000
               },
               {
-                "idx": 293,
+                "idx": 292,
                 "price": 40.097,
                 "type": "low",
                 "time": 1797595200000
               },
               {
-                "idx": 298,
+                "idx": 297,
                 "price": 43.898,
                 "type": "high",
                 "time": 1797667200000
@@ -12417,9 +12417,9 @@
         },
         "1D": {
           "smc": {
-            "price": 43.225,
-            "atr": 2.5646008397933335,
-            "atrPct": 5.93,
+            "price": 43.846,
+            "atr": 2.5917436969361907,
+            "atrPct": 5.91,
             "structure": {
               "trend": "down",
               "lastBreak": {
@@ -12468,9 +12468,9 @@
               ]
             },
             "ema": {
-              "e20": 40.27230936698355,
-              "e50": 43.93257160899624,
-              "e200": 50.257370973821054,
+              "e20": 40.33145222412641,
+              "e50": 43.95692455017271,
+              "e200": 50.263550078298664,
               "stack": "bearish",
               "priceVsE200": "below"
             },
